@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "dateLabel": "Sat, Nov 28, 2026",
   "menuDate": "2026-11-28",
-  "mealPeriod": "Lunch",
-  "fetchedAt": "2026-11-28T16:21:14.318964-05:00",
-  "fetchedAtEpochMs": 1795900874318,
+  "mealPeriod": "Dinner",
+  "fetchedAt": "2026-11-28T16:30:53.964497-05:00",
+  "fetchedAtEpochMs": 1795901453964,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -13,47 +13,43 @@
       "name": "Home",
       "items": [
         {
-          "name": "Miso Glazed Tilapia",
-          "cal": "70 Cal",
+          "name": "Piri Piri Pork Chop",
+          "cal": "120 Cal",
           "dietary": [
             "No Dairy",
-            "No Gluten",
-            "Eat Well"
+            "No Gluten"
           ]
         },
         {
-          "name": "Penne Marinara",
-          "cal": "230 Cal",
+          "name": "Alfredo Gochujang Pasta",
+          "cal": "320 Cal",
+          "dietary": [
+            "Vegetarian",
+            "Coolfood Meal"
+          ]
+        },
+        {
+          "name": "Chicken Fajita Burrito",
+          "cal": "260 Cal",
           "dietary": [
             "Coolfood Meal"
           ]
         },
         {
-          "name": "Vegetable Fried Rice",
-          "cal": "190 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Coolfood Meal",
-            "Plant Forward",
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Pork Belly Bao Bun",
-          "cal": "220 Cal",
-          "dietary": [
-            "No Dairy"
-          ]
-        },
-        {
-          "name": "Red Pepper & Bok Choy",
-          "cal": "60 Cal",
+          "name": "Broccoli Florets",
+          "cal": "30 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
             "Eat Well"
+          ]
+        },
+        {
+          "name": "Jalapeno White Rice",
+          "cal": "140 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten"
           ]
         }
       ],
@@ -63,27 +59,53 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "Spicy Mango Tofu Stir Fry",
-          "cal": "160 Cal",
-          "dietary": [
-            "Vegan",
-            "Coolfood Meal"
-          ]
-        },
-        {
-          "name": "Jackfruit Bao Bun",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegan"
-          ]
-        },
-        {
-          "name": "Curry Rice Pilaf",
-          "cal": "150 Cal",
+          "name": "Rosemary Polenta",
+          "cal": "35 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
             "Eat Well"
+          ]
+        },
+        {
+          "name": "Veggie Fajita Burrito",
+          "cal": "260 Cal",
+          "dietary": [
+            "Vegetarian",
+            "Coolfood Meal"
+          ]
+        },
+        {
+          "name": "Lemon Garlic Spinach",
+          "cal": "90 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten"
+          ]
+        },
+        {
+          "name": "Brussels Sprout Baked Penne",
+          "cal": "340 Cal",
+          "dietary": [
+            "Vegan",
+            "Coolfood Meal",
+            "No Gluten",
+            "Eat Well"
+          ],
+          "serving": "170 gram",
+          "servingOptions": [
+            "170 gram",
+            "178 gram"
+          ],
+          "servingCalories": [
+            {
+              "serving": "170 gram",
+              "cal": "340 Cal"
+            },
+            {
+              "serving": "178 gram",
+              "cal": "350 Cal"
+            }
           ]
         }
       ],
@@ -114,76 +136,6 @@
       "accent": "#ef4444"
     },
     {
-      "name": "Pho/Ramen",
-      "items": [
-        {
-          "name": "Rice Stick Noodles",
-          "cal": ""
-        },
-        {
-          "name": "Rice Vermicelli Noodles",
-          "cal": ""
-        },
-        {
-          "name": "Chicken Pho",
-          "cal": "120 Cal",
-          "dietary": [
-            "No Dairy",
-            "No Gluten"
-          ]
-        },
-        {
-          "name": "Vegetable Pho",
-          "cal": "140 Cal",
-          "dietary": [
-            "Vegan",
-            "Plant Forward",
-            "No Gluten"
-          ]
-        },
-        {
-          "name": "Five Spice Tofu",
-          "cal": "100 Cal"
-        },
-        {
-          "name": "Corn",
-          "cal": ""
-        },
-        {
-          "name": "Mushroom",
-          "cal": ""
-        },
-        {
-          "name": "Red Onions",
-          "cal": ""
-        },
-        {
-          "name": "Carrot",
-          "cal": ""
-        },
-        {
-          "name": "Green Onion",
-          "cal": ""
-        },
-        {
-          "name": "Kimchi",
-          "cal": ""
-        }
-      ],
-      "accent": "#10b981"
-    },
-    {
-      "name": "Sushi/Dumpling Bar",
-      "items": [
-        {
-          "name": "Maki Roll",
-          "cal": "15 Cal",
-          "ingredients": "Roll, Maki, Crab, Avocado, Cucumber"
-        }
-      ],
-      "accent": "#8b5cf6"
-    },
-    {
       "name": "Pizza",
       "items": [
         {
@@ -198,14 +150,6 @@
           ]
         },
         {
-          "name": "Meatball Pizza",
-          "cal": "210 Cal"
-        },
-        {
-          "name": "No Gluten Cheese Pizza",
-          "cal": ""
-        },
-        {
           "name": "Pepperoni Pizza",
           "cal": "190 Cal"
         },
@@ -215,35 +159,9 @@
           "dietary": [
             "Vegetarian"
           ]
-        },
-        {
-          "name": "Zucchini Cacio e Pepe Pizza",
-          "cal": "190 Cal"
         }
       ],
-      "accent": "#ec4899"
-    },
-    {
-      "name": "Pasta/Stir-Fry",
-      "items": [
-        {
-          "name": "Gluten-Free Penne Rigate",
-          "cal": ""
-        },
-        {
-          "name": "Marinara Sauce",
-          "cal": "40 Cal"
-        },
-        {
-          "name": "Pesto Sauce",
-          "cal": "420 Cal"
-        },
-        {
-          "name": "Alfredo Sauce",
-          "cal": "100 Cal"
-        }
-      ],
-      "accent": "#06b6d4"
+      "accent": "#10b981"
     },
     {
       "name": "Deli",
@@ -350,7 +268,7 @@
           "cal": ""
         }
       ],
-      "accent": "#3b82f6"
+      "accent": "#8b5cf6"
     },
     {
       "name": "Salad Bar",
@@ -436,7 +354,7 @@
           "cal": ""
         }
       ],
-      "accent": "#f59e0b"
+      "accent": "#ec4899"
     },
     {
       "name": "Soup",
@@ -446,20 +364,16 @@
           "cal": ""
         }
       ],
-      "accent": "#ef4444"
+      "accent": "#06b6d4"
     },
     {
       "name": "Bakery",
       "items": [
         {
-          "name": "Banana Cake",
-          "cal": "130 Cal"
-        },
-        {
-          "name": "Peach Crisp",
-          "cal": "160 Cal",
+          "name": "Blueberry Tart",
+          "cal": "100 Cal",
           "dietary": [
-            "Vegetarian"
+            "Vegan"
           ]
         },
         {
@@ -468,6 +382,10 @@
           "dietary": [
             "Vegetarian"
           ]
+        },
+        {
+          "name": "Oreo Rice Krispie Square",
+          "cal": "120 Cal"
         },
         {
           "name": "Chocolate Chip Cookie",
@@ -484,6 +402,14 @@
           ]
         },
         {
+          "name": "Salted Chocolate Chip Cookie",
+          "cal": "140 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten"
+          ]
+        },
+        {
           "name": "Sugar Cookie",
           "cal": "110 Cal",
           "dietary": [
@@ -491,7 +417,7 @@
           ]
         }
       ],
-      "accent": "#10b981"
+      "accent": "#3b82f6"
     },
     {
       "name": "Smoothie",
@@ -525,7 +451,7 @@
           "cal": "0 Cal"
         }
       ],
-      "accent": "#8b5cf6"
+      "accent": "#f59e0b"
     }
   ]
 }
