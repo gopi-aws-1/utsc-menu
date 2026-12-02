@@ -1,6 +1,6 @@
 {
-  "lastAttempt": "2026-12-02T07:54:54.544612-05:00",
-  "lastSuccessfulFetch": "2026-12-01T19:50:56.202168-05:00",
-  "lastError": "Frame https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall: Selected date heading conflicts with source menu title: title='Daily Menu Breakfast - Wed 12/02', headings=['Wed, Dec 02']",
-  "success": false
+  "lastAttempt": "2026-12-02T08:01:31.153040-05:00",
+  "lastSuccessfulFetch": "2026-12-02T08:01:30.827734-05:00",
+  "lastError": "",
+  "success": true
 }
