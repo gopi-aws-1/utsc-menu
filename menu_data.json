@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "dateLabel": "Wed, Dec 02, 2026",
   "menuDate": "2026-12-02",
-  "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-02T16:21:27.082191-05:00",
-  "fetchedAtEpochMs": 1796246487082,
+  "mealPeriod": "Dinner",
+  "fetchedAt": "2026-12-02T16:31:07.126336-05:00",
+  "fetchedAtEpochMs": 1796247067126,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -13,75 +13,54 @@
       "name": "Home",
       "items": [
         {
-          "name": "Cajun Pork Souvlaki",
-          "cal": "200 Cal",
+          "name": "Thai Red Chicken Curry",
+          "cal": "160 Cal",
           "dietary": [
+            "Coolfood Meal",
             "No Dairy",
-            "No Gluten"
+            "No Gluten",
+            "Eat Well"
           ]
         },
         {
-          "name": "Butternut Squash Macaroni & Cheese",
-          "cal": "340 Cal",
+          "name": "Teriyaki Chicken Stir Fry",
+          "cal": "220 Cal",
+          "dietary": [
+            "Coolfood Meal",
+            "No Dairy",
+            "No Gluten",
+            "Eat Well"
+          ]
+        },
+        {
+          "name": "Primavera Rose Penne",
+          "cal": "240 Cal",
           "dietary": [
             "Coolfood Meal",
             "Eat Well"
           ]
         },
         {
-          "name": "California Vegetable Medley",
-          "cal": "45 Cal",
+          "name": "Grilled Chicken Taco",
+          "cal": "210 Cal"
+        },
+        {
+          "name": "Honey Roasted Carrots & Parsnips",
+          "cal": "170 Cal",
           "dietary": [
-            "Vegan",
+            "Vegetarian",
+            "No Dairy",
             "No Gluten",
             "Eat Well"
           ]
         },
         {
-          "name": "Grilled Greek Pita",
-          "cal": "5170 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
-        },
-        {
-          "name": "Greek Falafel Pita",
-          "cal": "250 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Plant Forward"
-          ]
-        },
-        {
-          "name": "Herb White Rice",
+          "name": "Jasmine Rice",
           "cal": "130 Cal",
           "dietary": [
             "Vegan",
-            "No Gluten"
-          ]
-        },
-        {
-          "name": "Classic Poutine",
-          "cal": "260 Cal",
-          "serving": "160 gram",
-          "servingOptions": [
-            "160 gram",
-            "180 gram",
-            "170 gram"
-          ],
-          "servingCalories": [
-            {
-              "serving": "160 gram",
-              "cal": "260 Cal"
-            },
-            {
-              "serving": "170 gram",
-              "cal": "270 Cal"
-            },
-            {
-              "serving": "180 gram",
-              "cal": "290 Cal"
-            }
+            "No Gluten",
+            "Eat Well"
           ]
         }
       ],
@@ -91,36 +70,27 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "Sweet Potato Coconut Curry",
-          "cal": "180 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Vegetable Biriyani",
-          "cal": "160 Cal",
+          "name": "Kale, Lentil & Quinoa Stew",
+          "cal": "100 Cal",
           "dietary": [
             "Vegan",
             "Coolfood Meal",
-            "Plant Forward",
             "No Gluten",
             "Eat Well"
           ]
         },
         {
-          "name": "Greek Falafel Pita",
-          "cal": "250 Cal",
+          "name": "Lebanese Lentil Taco",
+          "cal": "160 Cal",
           "dietary": [
             "Vegetarian",
+            "Coolfood Meal",
             "Plant Forward"
           ]
         },
         {
-          "name": "Ginger Roasted Cauliflower & Carrots",
-          "cal": "100 Cal",
+          "name": "Winter Vegetable Medley",
+          "cal": "35 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
@@ -128,11 +98,10 @@
           ]
         },
         {
-          "name": "Curry Lentils",
-          "cal": "120 Cal",
+          "name": "Parsley Potatoes",
+          "cal": "100 Cal",
           "dietary": [
             "Vegan",
-            "Coolfood Meal",
             "No Gluten",
             "Eat Well"
           ]
@@ -156,17 +125,6 @@
         }
       ],
       "accent": "#ef4444"
-    },
-    {
-      "name": "Sushi/Dumpling Bar",
-      "items": [
-        {
-          "name": "Maki Roll",
-          "cal": "15 Cal",
-          "ingredients": "Roll, Maki, Crab, Avocado, Cucumber"
-        }
-      ],
-      "accent": "#10b981"
     },
     {
       "name": "Pizza",
@@ -195,25 +153,7 @@
           "cal": "190 Cal"
         }
       ],
-      "accent": "#8b5cf6"
-    },
-    {
-      "name": "Pasta/Stir-Fry",
-      "items": [
-        {
-          "name": "Marinara Sauce",
-          "cal": "40 Cal"
-        },
-        {
-          "name": "Pesto Sauce",
-          "cal": "420 Cal"
-        },
-        {
-          "name": "Alfredo Sauce",
-          "cal": "100 Cal"
-        }
-      ],
-      "accent": "#ec4899"
+      "accent": "#10b981"
     },
     {
       "name": "Deli",
@@ -319,7 +259,7 @@
           "cal": ""
         }
       ],
-      "accent": "#06b6d4"
+      "accent": "#8b5cf6"
     },
     {
       "name": "Salad Bar",
@@ -417,7 +357,7 @@
           "cal": ""
         }
       ],
-      "accent": "#3b82f6"
+      "accent": "#ec4899"
     },
     {
       "name": "Soup",
@@ -427,7 +367,7 @@
           "cal": ""
         }
       ],
-      "accent": "#f59e0b"
+      "accent": "#06b6d4"
     },
     {
       "name": "Bakery",
@@ -441,8 +381,8 @@
           ]
         },
         {
-          "name": "Sticky Toffee Pudding",
-          "cal": "150 Cal",
+          "name": "Triple Chocolate Fudge Cake",
+          "cal": "100 Cal",
           "dietary": [
             "Vegetarian"
           ]
@@ -470,7 +410,7 @@
           ]
         }
       ],
-      "accent": "#ef4444"
+      "accent": "#3b82f6"
     },
     {
       "name": "Smoothie",
@@ -504,7 +444,7 @@
           "cal": "0 Cal"
         }
       ],
-      "accent": "#10b981"
+      "accent": "#f59e0b"
     }
   ]
 }
