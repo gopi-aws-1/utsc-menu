@@ -300,14 +300,24 @@ def selected_source_menu(frame, reference: datetime) -> tuple[str, datetime]:
         raise RuntimeError("Source-selected date is unexpectedly distant")
     if selected.strftime("%a").lower() != weekday.lower():
         raise RuntimeError("Source weekday and date disagree")
-    expected_heading = f"{selected.strftime('%a, %b')} {selected.day}"
+    # MyDiningHub may render the day with a leading zero (e.g. Dec 02),
+    # while Python's date formatting produces an unpadded day (Dec 2).
+    # Compare the date components rather than requiring identical formatting.
     headings = frame.locator('h2[class*="text-heading-4"]')
     visible_headings = [
         h.inner_text().strip()
         for h in (headings.nth(i) for i in range(headings.count()))
         if h.is_visible()
     ]
-    if expected_heading not in visible_headings:
+    heading_matches = any(
+        re.fullmatch(
+            rf"{re.escape(selected.strftime('%a'))},\\s*{re.escape(selected.strftime('%b'))}\\s+0?{selected.day}",
+            heading,
+            re.I,
+        )
+        for heading in visible_headings
+    )
+    if not heading_matches:
         # MyDiningHub can roll its calendar forward before Toronto midnight
         # while its printed menu is still today's final meal. Accept only
         # that exact one-day-ahead rollover during local evening hours.
