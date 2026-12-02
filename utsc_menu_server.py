@@ -311,7 +311,7 @@ def selected_source_menu(frame, reference: datetime) -> tuple[str, datetime]:
     ]
     heading_matches = any(
         re.fullmatch(
-            rf"{re.escape(selected.strftime('%a'))},\\s*{re.escape(selected.strftime('%b'))}\\s+0?{selected.day}",
+            rf"{re.escape(selected.strftime('%a'))},\s*{re.escape(selected.strftime('%b'))}\s+0?{selected.day}",
             heading,
             re.I,
         )
