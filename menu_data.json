@@ -3,8 +3,8 @@
   "dateLabel": "Thu, Dec 03, 2026",
   "menuDate": "2026-12-03",
   "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-03T13:29:13.697007-05:00",
-  "fetchedAtEpochMs": 1796322553697,
+  "fetchedAt": "2026-12-03T13:31:02.238612-05:00",
+  "fetchedAtEpochMs": 1796322662238,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -18,19 +18,11 @@
         },
         {
           "name": "Penne Marinara",
-          "cal": "230 Cal",
-          "dietary": [
-            "Coolfood Meal"
-          ]
+          "cal": "230 Cal"
         },
         {
           "name": "Broccoli",
-          "cal": "35 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "35 Cal"
         },
         {
           "name": "Potato Wedges",
@@ -38,11 +30,7 @@
         },
         {
           "name": "Egg Noodles",
-          "cal": "180 Cal",
-          "dietary": [
-            "Vegetarian",
-            "No Dairy"
-          ]
+          "cal": "180 Cal"
         },
         {
           "name": "Pulled Pork Sandwich",
@@ -71,36 +59,19 @@
       "items": [
         {
           "name": "Tempeh Steak",
-          "cal": "160 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
+          "cal": "160 Cal"
         },
         {
           "name": "Plant Based Sausage Bean Stew",
-          "cal": "170 Cal",
-          "dietary": [
-            "Vegan",
-            "Plant Forward"
-          ]
+          "cal": "170 Cal"
         },
         {
           "name": "Plant Based Beef Fajita",
-          "cal": "280 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Coolfood Meal"
-          ]
+          "cal": "280 Cal"
         },
         {
           "name": "Basmati Rice",
-          "cal": "110 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "110 Cal"
         }
       ],
       "accent": "#f59e0b"
@@ -110,10 +81,7 @@
       "items": [
         {
           "name": "Waffle",
-          "cal": "370 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "370 Cal"
         },
         {
           "name": "Maple Syrup",
@@ -138,17 +106,11 @@
       "items": [
         {
           "name": "Cheese Pizza",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Deluxe Pizza",
-          "cal": "180 Cal",
-          "dietary": [
-            "Coolfood Meal"
-          ]
+          "cal": "180 Cal"
         },
         {
           "name": "Pepperoni Pizza",
@@ -156,10 +118,7 @@
         },
         {
           "name": "Spinach, Olive & Goat Cheese Pizza",
-          "cal": "170 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "170 Cal"
         }
       ],
       "accent": "#8b5cf6"
@@ -191,40 +150,23 @@
         },
         {
           "name": "Buffalo Chickpea Wrap",
-          "cal": "280 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Coolfood Meal",
-            "Eat Well"
-          ]
+          "cal": "280 Cal"
         },
         {
           "name": "Baguette",
-          "cal": "330 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "330 Cal"
         },
         {
           "name": "White Bread",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Whole Wheat Bread",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Tortilla",
-          "cal": "310 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "310 Cal"
         },
         {
           "name": "Cheddar Cheese",
@@ -390,46 +332,27 @@
       "items": [
         {
           "name": "Oat Bar",
-          "cal": "190 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "190 Cal"
         },
         {
           "name": "Tiger Brownie",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "130 Cal"
         },
         {
           "name": "Chocolate Chip Cookie",
-          "cal": "120 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "120 Cal"
         },
         {
           "name": "Double Chocolate Cookie",
-          "cal": "160 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "160 Cal"
         },
         {
           "name": "Ginger Molasses Cookie",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegetarian",
-            "No Dairy"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Oatmeal Raisin Cookie",
-          "cal": "120 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "120 Cal"
         }
       ],
       "accent": "#ef4444"
@@ -439,11 +362,7 @@
       "items": [
         {
           "name": "Soy Milk",
-          "cal": "10 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
+          "cal": "10 Cal"
         },
         {
           "name": "Coconut Yogurt",
