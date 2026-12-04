@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "dateLabel": "Fri, Dec 04, 2026",
   "menuDate": "2026-12-04",
-  "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-04T16:21:16.953886-05:00",
-  "fetchedAtEpochMs": 1796419276953,
+  "mealPeriod": "Dinner",
+  "fetchedAt": "2026-12-04T16:30:59.628616-05:00",
+  "fetchedAtEpochMs": 1796419859628,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -13,24 +13,22 @@
       "name": "Home",
       "items": [
         {
-          "name": "Piri Piri Pork Chop",
-          "cal": "120 Cal",
+          "name": "Country Style Meatloaf",
+          "cal": "140 Cal",
           "dietary": [
-            "No Dairy",
-            "No Gluten"
-          ]
-        },
-        {
-          "name": "Taco Pasta",
-          "cal": "360 Cal"
-        },
-        {
-          "name": "Banh Mi Chicken Wrap",
-          "cal": "230 Cal",
-          "dietary": [
-            "Coolfood Meal",
             "No Dairy"
           ]
+        },
+        {
+          "name": "Sausage & Pepper Baked Rotini",
+          "cal": "290 Cal",
+          "dietary": [
+            "Coolfood Meal"
+          ]
+        },
+        {
+          "name": "Italian Sausage Hot Dog",
+          "cal": "550 Cal"
         },
         {
           "name": "Roasted Vegetables",
@@ -42,8 +40,8 @@
           ]
         },
         {
-          "name": "Lemon Paprika Potatoes",
-          "cal": "130 Cal",
+          "name": "Lemon Ginger Rice",
+          "cal": "150 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
@@ -57,43 +55,19 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "Sweet Potato Chickpea Curry",
-          "cal": "170 Cal",
-          "dietary": [
-            "Vegan",
-            "Coolfood Meal",
-            "Plant Forward",
-            "No Gluten"
-          ]
-        },
-        {
-          "name": "Cauliflower Rice",
-          "cal": "15 Cal",
+          "name": "Baked Black Beans",
+          "cal": "120 Cal",
           "dietary": [
             "Vegan",
             "No Gluten"
           ]
         },
         {
-          "name": "Tahini Falafel Bowl",
-          "cal": "300 Cal",
+          "name": "Lentil Dahl",
+          "cal": "160 Cal",
           "dietary": [
-            "Vegan"
-          ],
-          "serving": "175 gram",
-          "servingOptions": [
-            "175 gram",
-            "165 gram"
-          ],
-          "servingCalories": [
-            {
-              "serving": "165 gram",
-              "cal": "290 Cal"
-            },
-            {
-              "serving": "175 gram",
-              "cal": "300 Cal"
-            }
+            "Vegan",
+            "No Gluten"
           ]
         },
         {
@@ -136,17 +110,6 @@
       "accent": "#ef4444"
     },
     {
-      "name": "Sushi/Dumpling Bar",
-      "items": [
-        {
-          "name": "Maki Roll",
-          "cal": "15 Cal",
-          "ingredients": "Roll, Maki, Crab, Avocado, Cucumber"
-        }
-      ],
-      "accent": "#10b981"
-    },
-    {
       "name": "Pizza",
       "items": [
         {
@@ -173,25 +136,7 @@
           ]
         }
       ],
-      "accent": "#8b5cf6"
-    },
-    {
-      "name": "Pasta/Stir-Fry",
-      "items": [
-        {
-          "name": "Marinara Sauce",
-          "cal": "40 Cal"
-        },
-        {
-          "name": "Pesto Sauce",
-          "cal": "420 Cal"
-        },
-        {
-          "name": "Alfredo Sauce",
-          "cal": "100 Cal"
-        }
-      ],
-      "accent": "#ec4899"
+      "accent": "#10b981"
     },
     {
       "name": "Deli",
@@ -285,7 +230,7 @@
           "cal": ""
         }
       ],
-      "accent": "#06b6d4"
+      "accent": "#8b5cf6"
     },
     {
       "name": "Salad Bar",
@@ -375,7 +320,7 @@
           "cal": ""
         }
       ],
-      "accent": "#3b82f6"
+      "accent": "#ec4899"
     },
     {
       "name": "Soup",
@@ -385,15 +330,11 @@
           "cal": ""
         }
       ],
-      "accent": "#f59e0b"
+      "accent": "#06b6d4"
     },
     {
       "name": "Bakery",
       "items": [
-        {
-          "name": "Pineapple Upside Down Cake",
-          "cal": "120 Cal"
-        },
         {
           "name": "Blueberry Tart",
           "cal": "100 Cal",
@@ -416,21 +357,15 @@
           ]
         },
         {
-          "name": "Sweet & Salty Rice Krispie Square",
-          "cal": "100 Cal"
-        },
-        {
-          "name": "Banana Snickerdoodle Cookie",
-          "cal": "140 Cal",
+          "name": "Chocolate Chip Cookie",
+          "cal": "120 Cal",
           "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
+            "Vegetarian"
           ]
         },
         {
-          "name": "Chocolate Chip Cookie",
-          "cal": "120 Cal",
+          "name": "Double Chocolate Cookie",
+          "cal": "160 Cal",
           "dietary": [
             "Vegetarian"
           ]
@@ -450,7 +385,7 @@
           ]
         }
       ],
-      "accent": "#ef4444"
+      "accent": "#3b82f6"
     },
     {
       "name": "Smoothie",
@@ -484,7 +419,7 @@
           "cal": "0 Cal"
         }
       ],
-      "accent": "#10b981"
+      "accent": "#f59e0b"
     }
   ]
 }
