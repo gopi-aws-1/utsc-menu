@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "dateLabel": "Sat, Dec 05, 2026",
   "menuDate": "2026-12-05",
-  "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-05T16:21:37.512841-05:00",
-  "fetchedAtEpochMs": 1796505697512,
+  "mealPeriod": "Dinner",
+  "fetchedAt": "2026-12-05T16:30:57.387736-05:00",
+  "fetchedAtEpochMs": 1796506257387,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -13,33 +13,31 @@
       "name": "Home",
       "items": [
         {
-          "name": "Maple Harissa Salmon",
-          "cal": "90 Cal",
+          "name": "Honey Garlic Chicken Drumstick",
+          "cal": "120 Cal",
           "dietary": [
             "No Dairy",
-            "No Gluten",
             "Eat Well"
           ]
         },
         {
-          "name": "French Onion Baked Pasta",
-          "cal": "140 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Coolfood Meal",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Grilled Cheese Sandwich",
-          "cal": "170 Cal",
+          "name": "Perogies with Cheddar & Onion",
+          "cal": "350 Cal",
           "dietary": [
             "Vegetarian"
           ]
         },
         {
-          "name": "California Vegetable Medley",
-          "cal": "45 Cal",
+          "name": "Tomato & Feta Baked Pasta",
+          "cal": "340 Cal",
+          "dietary": [
+            "Vegetarian",
+            "Coolfood Meal"
+          ]
+        },
+        {
+          "name": "Rapini",
+          "cal": "25 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
@@ -47,12 +45,11 @@
           ]
         },
         {
-          "name": "Basmati Rice",
-          "cal": "110 Cal",
+          "name": "Herb White Rice",
+          "cal": "130 Cal",
           "dietary": [
             "Vegan",
-            "No Gluten",
-            "Eat Well"
+            "No Gluten"
           ]
         }
       ],
@@ -62,27 +59,28 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "Mushroom Bourguignon",
-          "cal": "70 Cal",
+          "name": "Korean BBQ Tofu",
+          "cal": "160 Cal",
           "dietary": [
             "Vegan",
-            "Coolfood Meal",
-            "No Gluten",
             "Eat Well"
           ]
         },
         {
-          "name": "Coponata",
-          "cal": "90 Cal",
+          "name": "Bok Choy",
+          "cal": "40 Cal",
           "dietary": [
             "Vegan",
-            "No Gluten",
             "Eat Well"
           ]
         },
         {
-          "name": "Braised White Beans & Kale",
-          "cal": "130 Cal"
+          "name": "Creamy Miso & Coconut Polenta",
+          "cal": "190 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten"
+          ]
         }
       ],
       "accent": "#f59e0b"
@@ -103,17 +101,6 @@
         }
       ],
       "accent": "#ef4444"
-    },
-    {
-      "name": "Sushi/Dumpling Bar",
-      "items": [
-        {
-          "name": "Maki Roll",
-          "cal": "15 Cal",
-          "ingredients": "Roll, Maki, Crab, Avocado, Cucumber"
-        }
-      ],
-      "accent": "#10b981"
     },
     {
       "name": "Pizza",
@@ -141,25 +128,7 @@
           "cal": "180 Cal"
         }
       ],
-      "accent": "#8b5cf6"
-    },
-    {
-      "name": "Pasta/Stir-Fry",
-      "items": [
-        {
-          "name": "Marinara Sauce",
-          "cal": "40 Cal"
-        },
-        {
-          "name": "Pesto Sauce",
-          "cal": "420 Cal"
-        },
-        {
-          "name": "Alfredo Sauce",
-          "cal": "100 Cal"
-        }
-      ],
-      "accent": "#ec4899"
+      "accent": "#10b981"
     },
     {
       "name": "Deli",
@@ -265,7 +234,7 @@
           ]
         }
       ],
-      "accent": "#06b6d4"
+      "accent": "#8b5cf6"
     },
     {
       "name": "Salad Bar",
@@ -363,11 +332,26 @@
           "cal": ""
         }
       ],
-      "accent": "#3b82f6"
+      "accent": "#ec4899"
     },
     {
       "name": "Bakery",
       "items": [
+        {
+          "name": "Vegan No Gluten Chocolate Cake",
+          "cal": "150 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten"
+          ]
+        },
+        {
+          "name": "Raspberry Tart",
+          "cal": "100 Cal",
+          "dietary": [
+            "Vegan"
+          ]
+        },
         {
           "name": "Cookie Brownie",
           "cal": "220 Cal",
@@ -401,7 +385,7 @@
           ]
         }
       ],
-      "accent": "#f59e0b"
+      "accent": "#06b6d4"
     },
     {
       "name": "Smoothie",
@@ -435,7 +419,7 @@
           "cal": "0 Cal"
         }
       ],
-      "accent": "#ef4444"
+      "accent": "#3b82f6"
     }
   ]
 }
