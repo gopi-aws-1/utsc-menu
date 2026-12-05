@@ -3,8 +3,8 @@
   "dateLabel": "Sat, Dec 05, 2026",
   "menuDate": "2026-12-05",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-05T08:01:02.245942-05:00",
-  "fetchedAtEpochMs": 1796475662245,
+  "fetchedAt": "2026-12-05T08:11:02.020520-05:00",
+  "fetchedAtEpochMs": 1796476262020,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -107,7 +107,7 @@
             },
             {
               "serving": "118 gram",
-              "cal": "170 Cal"
+              "cal": "180 Cal"
             }
           ]
         },
