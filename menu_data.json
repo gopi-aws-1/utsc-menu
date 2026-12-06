@@ -3,8 +3,8 @@
   "dateLabel": "Sun, Dec 06, 2026",
   "menuDate": "2026-12-06",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-06T09:51:28.295460-05:00",
-  "fetchedAtEpochMs": 1796568688295,
+  "fetchedAt": "2026-12-06T10:00:57.379254-05:00",
+  "fetchedAtEpochMs": 1796569257379,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -92,6 +92,15 @@
         },
         {
           "name": "Brown Rice",
+          "cal": "120 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten",
+            "Eat Well"
+          ]
+        },
+        {
+          "name": "Mixed Berry Oatmeal",
           "cal": "120 Cal",
           "dietary": [
             "Vegan",
