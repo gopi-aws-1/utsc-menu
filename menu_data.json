@@ -3,8 +3,8 @@
   "dateLabel": "Mon, Dec 07, 2026",
   "menuDate": "2026-12-07",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-07T06:51:00.589170-05:00",
-  "fetchedAtEpochMs": 1796644260589,
+  "fetchedAt": "2026-12-07T07:01:01.301587-05:00",
+  "fetchedAtEpochMs": 1796644861301,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -58,22 +58,22 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "Shakshuka Egg Cup",
-          "cal": "140 Cal",
+          "name": "Chickpea Curry",
+          "cal": "150 Cal",
           "dietary": [
             "Vegetarian",
             "Coolfood Meal",
-            "Plant Forward",
-            "No Dairy",
+            "No Gluten",
             "Eat Well"
           ]
         },
         {
-          "name": "Lentil Dahl",
-          "cal": "160 Cal",
+          "name": "Asian Vegetable Medley",
+          "cal": "45 Cal",
           "dietary": [
             "Vegan",
-            "No Gluten"
+            "No Gluten",
+            "Eat Well"
           ]
         },
         {
