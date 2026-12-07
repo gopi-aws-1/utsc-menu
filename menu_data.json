@@ -3,8 +3,8 @@
   "dateLabel": "Mon, Dec 07, 2026",
   "menuDate": "2026-12-07",
   "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-07T12:51:18.739253-05:00",
-  "fetchedAtEpochMs": 1796665878739,
+  "fetchedAt": "2026-12-07T13:01:02.692350-05:00",
+  "fetchedAtEpochMs": 1796666462692,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -69,14 +69,6 @@
     {
       "name": "Vegan",
       "items": [
-        {
-          "name": "Teriyaki Plant Based Meatballs",
-          "cal": "210 Cal",
-          "dietary": [
-            "Vegan",
-            "Plant Forward"
-          ]
-        },
         {
           "name": "Lentil Barbacoa Taco",
           "cal": ""
