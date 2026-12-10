@@ -3,8 +3,8 @@
   "dateLabel": "Thu, Dec 10, 2026",
   "menuDate": "2026-12-10",
   "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-10T13:33:24.678339-05:00",
-  "fetchedAtEpochMs": 1796927604678,
+  "fetchedAt": "2026-12-10T13:40:57.101412-05:00",
+  "fetchedAtEpochMs": 1796928057101,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -72,6 +72,14 @@
             "Vegan",
             "Coolfood Meal",
             "Plant Forward",
+            "No Gluten"
+          ]
+        },
+        {
+          "name": "Basmati Rice",
+          "cal": "110 Cal",
+          "dietary": [
+            "Vegan",
             "No Gluten"
           ]
         },
