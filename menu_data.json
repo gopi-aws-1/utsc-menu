@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "dateLabel": "Thu, Dec 10, 2026",
   "menuDate": "2026-12-10",
-  "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-10T16:26:02.206156-05:00",
-  "fetchedAtEpochMs": 1796937962206,
+  "mealPeriod": "Dinner",
+  "fetchedAt": "2026-12-10T16:41:01.907442-05:00",
+  "fetchedAtEpochMs": 1796938861907,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -13,50 +13,62 @@
       "name": "Home",
       "items": [
         {
-          "name": "Pineapple Glazed Ham",
-          "cal": "80 Cal",
+          "name": "Roasted Turkey",
+          "cal": "100 Cal",
           "dietary": [
             "No Dairy",
             "No Gluten"
           ]
         },
         {
-          "name": "Spinach & Pepper Baked Rigatoni",
-          "cal": "210 Cal",
+          "name": "Cheese Tortellini Marinara",
+          "cal": "350 Cal",
           "dietary": [
-            "Vegetarian",
-            "Coolfood Meal",
-            "Eat Well"
+            "Coolfood Meal"
           ]
         },
         {
-          "name": "Spicy Crispy Chicken Snack Wrap",
-          "cal": "250 Cal"
-        },
-        {
-          "name": "Vegetable Medley",
-          "cal": "60 Cal",
+          "name": "Parmesan Green Beans",
+          "cal": "40 Cal",
           "dietary": [
-            "Vegan",
             "No Gluten",
             "Eat Well"
           ]
         },
         {
-          "name": "White Rice",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
-        },
-        {
-          "name": "Potato Wedges",
+          "name": "Mashed Potato & Parsnips",
           "cal": "110 Cal",
           "dietary": [
-            "Vegan",
+            "Vegetarian",
             "No Gluten",
             "Eat Well"
+          ]
+        },
+        {
+          "name": "Hot Dog",
+          "cal": "410 Cal",
+          "dietary": [
+            "No Dairy"
+          ],
+          "serving": "160 gram",
+          "servingOptions": [
+            "160 gram",
+            "80 gram",
+            "120 gram"
+          ],
+          "servingCalories": [
+            {
+              "serving": "80 gram",
+              "cal": "210 Cal"
+            },
+            {
+              "serving": "120 gram",
+              "cal": "310 Cal"
+            },
+            {
+              "serving": "160 gram",
+              "cal": "410 Cal"
+            }
           ]
         }
       ],
@@ -66,26 +78,25 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "Sweet Potato Chickpea Curry",
-          "cal": "170 Cal",
+          "name": "Rice Noodle Pomodoro",
+          "cal": "240 Cal",
           "dietary": [
             "Vegan",
             "Coolfood Meal",
-            "Plant Forward",
             "No Gluten"
           ]
         },
         {
-          "name": "Basmati Rice",
-          "cal": "110 Cal",
+          "name": "Buffalo Cauliflower Wrap",
+          "cal": "330 Cal",
           "dietary": [
-            "Vegan",
-            "No Gluten"
+            "Vegetarian",
+            "Coolfood Meal"
           ]
         },
         {
-          "name": "Mushroom Risotto",
-          "cal": "140 Cal",
+          "name": "Rapini",
+          "cal": "25 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
@@ -93,27 +104,12 @@
           ]
         },
         {
-          "name": "Greek Falafel Wrap",
-          "cal": "290 Cal",
+          "name": "Lemon Paprika Potatoes",
+          "cal": "130 Cal",
           "dietary": [
-            "Vegetarian",
-            "Coolfood Meal",
+            "Vegan",
+            "No Gluten",
             "Eat Well"
-          ],
-          "serving": "140 gram",
-          "servingOptions": [
-            "140 gram",
-            "145 gram"
-          ],
-          "servingCalories": [
-            {
-              "serving": "140 gram",
-              "cal": "290 Cal"
-            },
-            {
-              "serving": "145 gram",
-              "cal": "300 Cal"
-            }
           ]
         }
       ],
@@ -135,17 +131,6 @@
         }
       ],
       "accent": "#ef4444"
-    },
-    {
-      "name": "Sushi/Dumpling Bar",
-      "items": [
-        {
-          "name": "Maki Roll",
-          "cal": "15 Cal",
-          "ingredients": "Roll, Maki, Crab, Avocado, Cucumber"
-        }
-      ],
-      "accent": "#10b981"
     },
     {
       "name": "Pizza",
@@ -174,25 +159,7 @@
           "cal": "190 Cal"
         }
       ],
-      "accent": "#8b5cf6"
-    },
-    {
-      "name": "Pasta/Stir-Fry",
-      "items": [
-        {
-          "name": "Marinara Sauce",
-          "cal": "40 Cal"
-        },
-        {
-          "name": "Pesto Sauce",
-          "cal": "420 Cal"
-        },
-        {
-          "name": "Alfredo Sauce",
-          "cal": "100 Cal"
-        }
-      ],
-      "accent": "#ec4899"
+      "accent": "#10b981"
     },
     {
       "name": "Deli",
@@ -289,7 +256,7 @@
           "cal": ""
         }
       ],
-      "accent": "#06b6d4"
+      "accent": "#8b5cf6"
     },
     {
       "name": "Salad Bar",
@@ -391,7 +358,7 @@
           "cal": ""
         }
       ],
-      "accent": "#3b82f6"
+      "accent": "#ec4899"
     },
     {
       "name": "Soup",
@@ -401,11 +368,18 @@
           "cal": ""
         }
       ],
-      "accent": "#f59e0b"
+      "accent": "#06b6d4"
     },
     {
       "name": "Bakery",
       "items": [
+        {
+          "name": "Apple Peach Crisp",
+          "cal": "160 Cal",
+          "dietary": [
+            "Vegetarian"
+          ]
+        },
         {
           "name": "Chickpea Blondie",
           "cal": "70 Cal",
@@ -416,12 +390,19 @@
           ]
         },
         {
+          "name": "Chocolate Chip Cookie",
+          "cal": "120 Cal",
+          "dietary": [
+            "Vegetarian"
+          ]
+        },
+        {
           "name": "Rice Krispie Square",
           "cal": "80 Cal"
         },
         {
-          "name": "Oat Fudge Bar",
-          "cal": "300 Cal",
+          "name": "Oatmeal Raisin Cookie",
+          "cal": "120 Cal",
           "dietary": [
             "Vegetarian"
           ]
@@ -435,22 +416,8 @@
           ]
         },
         {
-          "name": "Chocolate Chip Cookie",
-          "cal": "120 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
-        },
-        {
           "name": "Sugar Cookie",
           "cal": "110 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
-        },
-        {
-          "name": "Oatmeal Raisin Cookie",
-          "cal": "120 Cal",
           "dietary": [
             "Vegetarian"
           ]
@@ -478,7 +445,7 @@
           ]
         }
       ],
-      "accent": "#ef4444"
+      "accent": "#3b82f6"
     },
     {
       "name": "Smoothie",
@@ -512,7 +479,7 @@
           "cal": "0 Cal"
         }
       ],
-      "accent": "#10b981"
+      "accent": "#f59e0b"
     }
   ]
 }
