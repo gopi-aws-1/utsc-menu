@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "dateLabel": "Fri, Dec 11, 2026",
   "menuDate": "2026-12-11",
-  "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-11T16:20:59.570783-05:00",
-  "fetchedAtEpochMs": 1797024059570,
+  "mealPeriod": "Dinner",
+  "fetchedAt": "2026-12-11T16:31:34.251849-05:00",
+  "fetchedAtEpochMs": 1797024694251,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -13,47 +13,43 @@
       "name": "Home",
       "items": [
         {
-          "name": "Bombay Haddock",
-          "cal": "70 Cal",
+          "name": "Thai Chicken Stir Fry",
+          "cal": "180 Cal",
           "dietary": [
             "No Dairy",
-            "No Gluten",
-            "Eat Well"
+            "No Gluten"
           ]
         },
         {
-          "name": "Macaroni & Cheese",
-          "cal": "280 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
-        },
-        {
-          "name": "Vegetable Fried Rice",
-          "cal": "190 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Coolfood Meal",
-            "Plant Forward",
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Carnitas Pork Taco",
+          "name": "Penne Marinara",
           "cal": "220 Cal",
           "dietary": [
             "Coolfood Meal"
           ]
         },
         {
-          "name": "California Vegetable Medley",
-          "cal": "45 Cal",
+          "name": "Fish Tikka Taco",
+          "cal": "140 Cal",
+          "dietary": [
+            "Coolfood Meal",
+            "Eat Well"
+          ]
+        },
+        {
+          "name": "Broccoli Florets",
+          "cal": "30 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
             "Eat Well"
+          ]
+        },
+        {
+          "name": "Garlic Fried Rice",
+          "cal": "110 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten"
           ]
         }
       ],
@@ -63,8 +59,17 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "Plant Based Chili Macaroni & Cheese",
-          "cal": "310 Cal",
+          "name": "Tofu & Eggplant Stew",
+          "cal": "100 Cal",
+          "dietary": [
+            "Vegan",
+            "Coolfood Meal",
+            "No Gluten"
+          ]
+        },
+        {
+          "name": "Veggie Burger",
+          "cal": "400 Cal",
           "dietary": [
             "Vegan",
             "Coolfood Meal",
@@ -72,27 +77,8 @@
           ]
         },
         {
-          "name": "Chana Masala",
-          "cal": "190 Cal",
-          "dietary": [
-            "Vegan",
-            "Coolfood Meal",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Falafel",
-          "cal": "110 Cal",
-          "dietary": [
-            "Vegan",
-            "Plant Forward",
-            "No Gluten"
-          ]
-        },
-        {
-          "name": "Basmati Rice",
-          "cal": "110 Cal",
+          "name": "Vegetable Medley",
+          "cal": "60 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
@@ -100,12 +86,11 @@
           ]
         },
         {
-          "name": "Cajun Red Potatoes",
+          "name": "White Rice",
           "cal": "130 Cal",
           "dietary": [
             "Vegan",
-            "No Gluten",
-            "Eat Well"
+            "No Gluten"
           ]
         }
       ],
@@ -127,17 +112,6 @@
         }
       ],
       "accent": "#ef4444"
-    },
-    {
-      "name": "Sushi/Dumpling Bar",
-      "items": [
-        {
-          "name": "Maki Roll",
-          "cal": "15 Cal",
-          "ingredients": "Roll, Maki, Crab, Avocado, Cucumber"
-        }
-      ],
-      "accent": "#10b981"
     },
     {
       "name": "Pizza",
@@ -162,25 +136,7 @@
           "cal": "180 Cal"
         }
       ],
-      "accent": "#8b5cf6"
-    },
-    {
-      "name": "Pasta/Stir-Fry",
-      "items": [
-        {
-          "name": "Marinara Sauce",
-          "cal": "40 Cal"
-        },
-        {
-          "name": "Pesto Sauce",
-          "cal": "420 Cal"
-        },
-        {
-          "name": "Alfredo Sauce",
-          "cal": "100 Cal"
-        }
-      ],
-      "accent": "#ec4899"
+      "accent": "#10b981"
     },
     {
       "name": "Deli",
@@ -284,7 +240,7 @@
           "cal": ""
         }
       ],
-      "accent": "#06b6d4"
+      "accent": "#8b5cf6"
     },
     {
       "name": "Salad Bar",
@@ -366,24 +322,24 @@
           "cal": ""
         }
       ],
-      "accent": "#3b82f6"
+      "accent": "#ec4899"
     },
     {
       "name": "Bakery",
       "items": [
+        {
+          "name": "Pumpkin Cheesecake",
+          "cal": "190 Cal",
+          "dietary": [
+            "Vegetarian"
+          ]
+        },
         {
           "name": "Vegan Marble Cake",
           "cal": "210 Cal",
           "dietary": [
             "Vegan",
             "No Gluten"
-          ]
-        },
-        {
-          "name": "Cherry Crisp",
-          "cal": "160 Cal",
-          "dietary": [
-            "Vegetarian"
           ]
         },
         {
@@ -433,7 +389,7 @@
           ]
         }
       ],
-      "accent": "#f59e0b"
+      "accent": "#06b6d4"
     },
     {
       "name": "Smoothie",
@@ -467,7 +423,7 @@
           "cal": "0 Cal"
         }
       ],
-      "accent": "#ef4444"
+      "accent": "#3b82f6"
     }
   ]
 }
