@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "dateLabel": "Sat, Dec 12, 2026",
   "menuDate": "2026-12-12",
-  "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-12T16:21:25.981093-05:00",
-  "fetchedAtEpochMs": 1797110485981,
+  "mealPeriod": "Dinner",
+  "fetchedAt": "2026-12-12T16:31:22.052221-05:00",
+  "fetchedAtEpochMs": 1797111082052,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -13,8 +13,8 @@
       "name": "Home",
       "items": [
         {
-          "name": "Herb Roasted Chicken",
-          "cal": "170 Cal",
+          "name": "Teriyaki Salmon",
+          "cal": "70 Cal",
           "dietary": [
             "No Dairy",
             "No Gluten",
@@ -22,16 +22,22 @@
           ]
         },
         {
-          "name": "Tomato & Feta Baked Pasta",
-          "cal": "340 Cal",
+          "name": "Penne Primavera Rose",
+          "cal": "240 Cal",
           "dietary": [
-            "Vegetarian",
             "Coolfood Meal"
           ]
         },
         {
-          "name": "California Vegetable Medley",
-          "cal": "40 Cal",
+          "name": "Beef Taco",
+          "cal": "170 Cal",
+          "dietary": [
+            "No Gluten"
+          ]
+        },
+        {
+          "name": "Lemon Oregano Roasted Zucchini",
+          "cal": "110 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
@@ -39,35 +45,10 @@
           ]
         },
         {
-          "name": "Mexican Rice",
-          "cal": "150 Cal",
+          "name": "Lemon Pesto Risotto",
+          "cal": "200 Cal",
           "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "French Fries",
-          "cal": ""
-        },
-        {
-          "name": "Samosa",
-          "cal": "60 Cal",
-          "serving": "20 gram",
-          "servingOptions": [
-            "20 gram",
-            "85 gram"
-          ],
-          "servingCalories": [
-            {
-              "serving": "20 gram",
-              "cal": "60 Cal"
-            },
-            {
-              "serving": "85 gram",
-              "cal": "270 Cal"
-            }
+            "No Gluten"
           ]
         }
       ],
@@ -77,8 +58,16 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "California Vegetable Medley",
-          "cal": "40 Cal",
+          "name": "Southern Bean Bowl",
+          "cal": "310 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten"
+          ]
+        },
+        {
+          "name": "Peas & Carrots",
+          "cal": "60 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
@@ -86,38 +75,22 @@
           ]
         },
         {
-          "name": "Red Potatoes",
-          "cal": "120 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Lentil & Rice Stuffed Peppers",
+          "name": "Chickpea Eggplant Curry",
           "cal": "180 Cal",
           "dietary": [
             "Vegan",
             "Coolfood Meal",
-            "Plant Forward",
             "No Gluten",
             "Eat Well"
-          ],
-          "serving": "155 gram",
-          "servingOptions": [
-            "155 gram",
-            "170 gram"
-          ],
-          "servingCalories": [
-            {
-              "serving": "155 gram",
-              "cal": "180 Cal"
-            },
-            {
-              "serving": "170 gram",
-              "cal": "190 Cal"
-            }
+          ]
+        },
+        {
+          "name": "Basmati Rice",
+          "cal": "110 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten",
+            "Eat Well"
           ]
         }
       ],
@@ -148,17 +121,6 @@
       "accent": "#ef4444"
     },
     {
-      "name": "Sushi/Dumpling Bar",
-      "items": [
-        {
-          "name": "Maki Roll",
-          "cal": "15 Cal",
-          "ingredients": "Roll, Maki, Crab, Avocado, Cucumber"
-        }
-      ],
-      "accent": "#10b981"
-    },
-    {
       "name": "Pizza",
       "items": [
         {
@@ -185,25 +147,7 @@
           "cal": "190 Cal"
         }
       ],
-      "accent": "#8b5cf6"
-    },
-    {
-      "name": "Pasta/Stir-Fry",
-      "items": [
-        {
-          "name": "Marinara Sauce",
-          "cal": "40 Cal"
-        },
-        {
-          "name": "Pesto Sauce",
-          "cal": "420 Cal"
-        },
-        {
-          "name": "Alfredo Sauce",
-          "cal": "100 Cal"
-        }
-      ],
-      "accent": "#ec4899"
+      "accent": "#10b981"
     },
     {
       "name": "Deli",
@@ -310,7 +254,7 @@
           "cal": ""
         }
       ],
-      "accent": "#06b6d4"
+      "accent": "#8b5cf6"
     },
     {
       "name": "Salad Bar",
@@ -396,7 +340,7 @@
           "cal": ""
         }
       ],
-      "accent": "#3b82f6"
+      "accent": "#ec4899"
     },
     {
       "name": "Soup",
@@ -406,25 +350,14 @@
           "cal": ""
         }
       ],
-      "accent": "#f59e0b"
+      "accent": "#06b6d4"
     },
     {
       "name": "Bakery",
       "items": [
         {
-          "name": "Oreo Rice Krispie Square",
-          "cal": "120 Cal"
-        },
-        {
-          "name": "Tiger Brownie",
+          "name": "Haystack Brownie",
           "cal": "130 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
-        },
-        {
-          "name": "Wild Berry Macaroon Bar",
-          "cal": "120 Cal",
           "dietary": [
             "Vegetarian"
           ]
@@ -451,14 +384,6 @@
           ]
         },
         {
-          "name": "Salted Chocolate Chip Cookie",
-          "cal": "140 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
-        },
-        {
           "name": "Sugar Cookie",
           "cal": "110 Cal",
           "dietary": [
@@ -466,7 +391,7 @@
           ]
         }
       ],
-      "accent": "#ef4444"
+      "accent": "#3b82f6"
     },
     {
       "name": "Smoothie",
@@ -500,7 +425,7 @@
           "cal": "0 Cal"
         }
       ],
-      "accent": "#10b981"
+      "accent": "#f59e0b"
     }
   ]
 }
