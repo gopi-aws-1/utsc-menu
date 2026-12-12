@@ -3,8 +3,8 @@
   "dateLabel": "Sat, Dec 12, 2026",
   "menuDate": "2026-12-12",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-12T06:01:00.775107-05:00",
-  "fetchedAtEpochMs": 1797073260775,
+  "fetchedAt": "2026-12-12T06:11:23.909385-05:00",
+  "fetchedAtEpochMs": 1797073883909,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -39,10 +39,6 @@
             "Vegetarian",
             "No Gluten"
           ]
-        },
-        {
-          "name": "Bacon",
-          "cal": "70 Cal"
         },
         {
           "name": "Home Style Potatoes (118 millilitre)",
