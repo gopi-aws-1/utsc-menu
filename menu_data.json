@@ -3,8 +3,8 @@
   "dateLabel": "Sun, Dec 13, 2026",
   "menuDate": "2026-12-13",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-13T07:31:20.361568-05:00",
-  "fetchedAtEpochMs": 1797165080361,
+  "fetchedAt": "2026-12-13T07:41:21.142765-05:00",
+  "fetchedAtEpochMs": 1797165681142,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -40,8 +40,8 @@
           ]
         },
         {
-          "name": "Turkey Bacon",
-          "cal": "50 Cal",
+          "name": "Turkey Breakfast Sausage",
+          "cal": "90 Cal",
           "dietary": [
             "No Dairy",
             "No Gluten"
