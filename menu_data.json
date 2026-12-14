@@ -3,8 +3,8 @@
   "dateLabel": "Mon, Dec 14, 2026",
   "menuDate": "2026-12-14",
   "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-14T13:01:06.037813-05:00",
-  "fetchedAtEpochMs": 1797271266037,
+  "fetchedAt": "2026-12-14T13:21:27.432217-05:00",
+  "fetchedAtEpochMs": 1797272487432,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -17,13 +17,6 @@
           "cal": "160 Cal",
           "dietary": [
             "No Dairy"
-          ]
-        },
-        {
-          "name": "Fettuccine Alfredo",
-          "cal": "360 Cal",
-          "dietary": [
-            "Coolfood Meal"
           ]
         },
         {
