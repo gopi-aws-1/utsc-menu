@@ -3,8 +3,8 @@
   "dateLabel": "Mon, Dec 14, 2026",
   "menuDate": "2026-12-14",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-14T08:11:04.739916-05:00",
-  "fetchedAtEpochMs": 1797253864739,
+  "fetchedAt": "2026-12-14T08:21:15.096418-05:00",
+  "fetchedAtEpochMs": 1797254475096,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -66,15 +66,6 @@
           ]
         },
         {
-          "name": "Tex Mex Black Beans",
-          "cal": "100 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
           "name": "Basmati Rice",
           "cal": "110 Cal",
           "dietary": [
@@ -90,6 +81,10 @@
             "Vegan",
             "Eat Well"
           ]
+        },
+        {
+          "name": "Plant-Based Patty",
+          "cal": "230 Cal"
         }
       ],
       "accent": "#f59e0b"
