@@ -3,8 +3,8 @@
   "dateLabel": "Tue, Dec 15, 2026",
   "menuDate": "2026-12-15",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-15T03:31:03.174526-05:00",
-  "fetchedAtEpochMs": 1797323463174,
+  "fetchedAt": "2026-12-15T03:41:02.292731-05:00",
+  "fetchedAtEpochMs": 1797324062292,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -14,45 +14,23 @@
       "items": [
         {
           "name": "Hard Cooked Egg",
-          "cal": "80 Cal",
-          "dietary": [
-            "Vegetarian",
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "80 Cal"
         },
         {
           "name": "Scrambled Egg",
-          "cal": "140 Cal",
-          "dietary": [
-            "Vegetarian",
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "140 Cal"
         },
         {
           "name": "Mexicali Breakfast Sandwich",
-          "cal": "320 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Coolfood Meal"
-          ]
+          "cal": "320 Cal"
         },
         {
           "name": "Mexicali Burrito",
-          "cal": "260 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "260 Cal"
         },
         {
           "name": "Breakfast Sausage Patty",
-          "cal": "150 Cal",
-          "dietary": [
-            "No Dairy"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Home Style Potatoes (118 millilitre)",
@@ -79,37 +57,19 @@
       "items": [
         {
           "name": "Sweet & Sour Harvest Lentils",
-          "cal": "90 Cal",
-          "dietary": [
-            "Vegan",
-            "Coolfood Meal",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "90 Cal"
         },
         {
           "name": "Chimichurri Kidney Beans",
-          "cal": "140 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "140 Cal"
         },
         {
           "name": "White Rice",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
+          "cal": "130 Cal"
         },
         {
           "name": "Maple Cinnamon Plant Based French Toast",
-          "cal": "140 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "140 Cal"
         }
       ],
       "accent": "#f59e0b"
@@ -119,12 +79,7 @@
       "items": [
         {
           "name": "Sauteed Mushrooms",
-          "cal": "50 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "50 Cal"
         },
         {
           "name": "Egg",
@@ -196,18 +151,11 @@
       "items": [
         {
           "name": "Congee",
-          "cal": "50 Cal",
-          "dietary": [
-            "No Dairy",
-            "No Gluten"
-          ]
+          "cal": "50 Cal"
         },
         {
           "name": "Cream of Wheat",
-          "cal": "50 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "50 Cal"
         }
       ],
       "accent": "#8b5cf6"
@@ -217,17 +165,11 @@
       "items": [
         {
           "name": "Blueberry Muffin",
-          "cal": "60 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "60 Cal"
         },
         {
           "name": "Oatmeal Apple Muffin",
-          "cal": "60 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "60 Cal"
         },
         {
           "name": "Raisin Bran Muffin",
@@ -235,10 +177,7 @@
         },
         {
           "name": "Apple Coronet",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Croissant",
