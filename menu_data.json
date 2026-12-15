@@ -3,8 +3,8 @@
   "dateLabel": "Tue, Dec 15, 2026",
   "menuDate": "2026-12-15",
   "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-15T12:51:28.914604-05:00",
-  "fetchedAtEpochMs": 1797357088914,
+  "fetchedAt": "2026-12-15T13:01:22.116069-05:00",
+  "fetchedAtEpochMs": 1797357682116,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -58,6 +58,13 @@
       "name": "Vegan",
       "items": [
         {
+          "name": "Plant Based Meatballs",
+          "cal": "3840 Cal",
+          "dietary": [
+            "Vegan"
+          ]
+        },
+        {
           "name": "Chickpea Coconut Curry",
           "cal": "130 Cal",
           "dietary": [
@@ -74,10 +81,6 @@
             "No Gluten",
             "Eat Well"
           ]
-        },
-        {
-          "name": "Falafel",
-          "cal": ""
         },
         {
           "name": "Fiesta Lentil Taco",
