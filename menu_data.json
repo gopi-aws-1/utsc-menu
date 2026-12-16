@@ -3,8 +3,8 @@
   "dateLabel": "Wed, Dec 16, 2026",
   "menuDate": "2026-12-16",
   "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-16T13:11:06.164042-05:00",
-  "fetchedAtEpochMs": 1797444666164,
+  "fetchedAt": "2026-12-16T13:21:15.598837-05:00",
+  "fetchedAtEpochMs": 1797445275598,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -134,19 +134,16 @@
           ]
         },
         {
-          "name": "Fajita Chicken Pizza",
-          "cal": "180 Cal",
-          "dietary": [
-            "Coolfood Meal"
-          ]
-        },
-        {
           "name": "Garden Vegetable Pizza",
           "cal": "160 Cal",
           "dietary": [
             "Vegetarian",
             "Coolfood Meal"
           ]
+        },
+        {
+          "name": "Jalapeno Popper Pizza",
+          "cal": ""
         },
         {
           "name": "Pepperoni Pizza",
