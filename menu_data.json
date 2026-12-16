@@ -3,8 +3,8 @@
   "dateLabel": "Wed, Dec 16, 2026",
   "menuDate": "2026-12-16",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-16T09:11:05.066770-05:00",
-  "fetchedAtEpochMs": 1797430265066,
+  "fetchedAt": "2026-12-16T09:21:20.869014-05:00",
+  "fetchedAtEpochMs": 1797430880869,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -41,19 +41,8 @@
           ]
         },
         {
-          "name": "Egg BLT Breakfast Sandwich",
-          "cal": "350 Cal"
-        },
-        {
-          "name": "Mexicali Burrito",
-          "cal": "260 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
-        },
-        {
-          "name": "Grilled Ham",
-          "cal": "30 Cal",
+          "name": "Turkey Bacon",
+          "cal": "50 Cal",
           "dietary": [
             "No Dairy",
             "No Gluten"
