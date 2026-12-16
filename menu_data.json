@@ -3,8 +3,8 @@
   "dateLabel": "Wed, Dec 16, 2026",
   "menuDate": "2026-12-16",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-16T09:41:02.073203-05:00",
-  "fetchedAtEpochMs": 1797432062073,
+  "fetchedAt": "2026-12-16T09:51:00.146025-05:00",
+  "fetchedAtEpochMs": 1797432660146,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -46,23 +46,6 @@
           "dietary": [
             "No Dairy",
             "No Gluten"
-          ]
-        },
-        {
-          "name": "Pom Pom Potatoes (118 millilitre)",
-          "cal": "160 Cal"
-        },
-        {
-          "name": "Pom Pom Potatoes (89 millilitre)",
-          "cal": "120 Cal"
-        },
-        {
-          "name": "Pom Pom Potatoes",
-          "cal": "160 Cal",
-          "serving": "118 millilitre",
-          "servingOptions": [
-            "118 millilitre",
-            "89 millilitre"
           ]
         }
       ],
