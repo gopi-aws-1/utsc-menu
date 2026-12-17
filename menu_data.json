@@ -3,8 +3,8 @@
   "dateLabel": "Thu, Dec 17, 2026",
   "menuDate": "2026-12-17",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-17T07:11:16.920830-05:00",
-  "fetchedAtEpochMs": 1797509476920,
+  "fetchedAt": "2026-12-17T07:21:03.060266-05:00",
+  "fetchedAtEpochMs": 1797510063060,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -41,10 +41,11 @@
           ]
         },
         {
-          "name": "Breakfast Sausage Patty",
-          "cal": "150 Cal",
+          "name": "Grilled Ham",
+          "cal": "30 Cal",
           "dietary": [
-            "No Dairy"
+            "No Dairy",
+            "No Gluten"
           ]
         },
         {
