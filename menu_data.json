@@ -3,8 +3,8 @@
   "dateLabel": "Thu, Dec 17, 2026",
   "menuDate": "2026-12-17",
   "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-17T13:41:02.292698-05:00",
-  "fetchedAtEpochMs": 1797532862292,
+  "fetchedAt": "2026-12-17T13:51:03.794048-05:00",
+  "fetchedAtEpochMs": 1797533463794,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -22,10 +22,7 @@
         },
         {
           "name": "Beef Taco",
-          "cal": "170 Cal",
-          "dietary": [
-            "No Gluten"
-          ]
+          "cal": "210 Cal"
         },
         {
           "name": "Herb White Rice",
