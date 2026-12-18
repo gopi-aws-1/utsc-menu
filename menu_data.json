@@ -3,8 +3,8 @@
   "dateLabel": "Fri, Dec 18, 2026",
   "menuDate": "2026-12-18",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-18T01:20:53.440872-05:00",
-  "fetchedAtEpochMs": 1797574853440,
+  "fetchedAt": "2026-12-18T01:31:36.281892-05:00",
+  "fetchedAtEpochMs": 1797575496281,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -14,23 +14,11 @@
       "items": [
         {
           "name": "Hard Cooked Egg",
-          "cal": "80 Cal",
-          "dietary": [
-            "Vegetarian",
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "80 Cal"
         },
         {
           "name": "Scrambled Egg",
-          "cal": "140 Cal",
-          "dietary": [
-            "Vegetarian",
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "140 Cal"
         },
         {
           "name": "Chorizo Breakfast Wrap",
@@ -38,11 +26,7 @@
         },
         {
           "name": "Turkey Bacon",
-          "cal": "50 Cal",
-          "dietary": [
-            "No Dairy",
-            "No Gluten"
-          ]
+          "cal": "50 Cal"
         },
         {
           "name": "Pom Pom Potatoes (118 millilitre)",
@@ -69,26 +53,15 @@
       "items": [
         {
           "name": "Green Lentils",
-          "cal": "",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
+          "cal": ""
         },
         {
           "name": "White Rice",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
+          "cal": "130 Cal"
         },
         {
           "name": "Maple Cinnamon Plant Based French Toast",
-          "cal": "140 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "140 Cal"
         },
         {
           "name": "Plant-Based Patty",
@@ -102,12 +75,7 @@
       "items": [
         {
           "name": "Sauteed Mushrooms",
-          "cal": "50 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "50 Cal"
         },
         {
           "name": "Egg",
@@ -179,10 +147,7 @@
       "items": [
         {
           "name": "Cream of Wheat",
-          "cal": "50 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "50 Cal"
         },
         {
           "name": "Miso Soup",
@@ -196,24 +161,15 @@
       "items": [
         {
           "name": "Banana Muffin",
-          "cal": "70 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "70 Cal"
         },
         {
           "name": "Carrot Muffin",
-          "cal": "60 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "60 Cal"
         },
         {
           "name": "Chocolate Chunk Muffin",
-          "cal": "70 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "70 Cal"
         },
         {
           "name": "Croissant",
@@ -221,10 +177,7 @@
         },
         {
           "name": "Raspberry Crown",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "150 Cal"
         }
       ],
       "accent": "#ec4899"
