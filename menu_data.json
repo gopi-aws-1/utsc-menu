@@ -3,8 +3,8 @@
   "dateLabel": "Sat, Dec 19, 2026",
   "menuDate": "2026-12-19",
   "mealPeriod": "Dinner",
-  "fetchedAt": "2026-12-19T19:24:43.702389-05:00",
-  "fetchedAtEpochMs": 1797726283702,
+  "fetchedAt": "2026-12-19T19:31:38.261313-05:00",
+  "fetchedAtEpochMs": 1797726698261,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -14,43 +14,23 @@
       "items": [
         {
           "name": "Pork & Sweet Potato Stew",
-          "cal": "180 Cal",
-          "dietary": [
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "180 Cal"
         },
         {
           "name": "Broccoli Cheese Orzo",
-          "cal": "350 Cal",
-          "dietary": [
-            "Coolfood Meal"
-          ]
+          "cal": "350 Cal"
         },
         {
           "name": "Korean Chicken Bao",
-          "cal": "170 Cal",
-          "dietary": [
-            "Coolfood Meal"
-          ]
+          "cal": "170 Cal"
         },
         {
           "name": "Winter Vegetable Medley",
-          "cal": "35 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "35 Cal"
         },
         {
           "name": "Jollof Rice",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "130 Cal"
         }
       ],
       "accent": "#3b82f6"
@@ -60,29 +40,15 @@
       "items": [
         {
           "name": "Plant Based Gumbo",
-          "cal": "230 Cal",
-          "dietary": [
-            "Vegan",
-            "Coolfood Meal",
-            "Eat Well"
-          ]
+          "cal": "230 Cal"
         },
         {
           "name": "Corn",
-          "cal": "100 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "100 Cal"
         },
         {
           "name": "Seven Grain Medley",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegan",
-            "Eat Well"
-          ]
+          "cal": "130 Cal"
         }
       ],
       "accent": "#f59e0b"
@@ -92,10 +58,7 @@
       "items": [
         {
           "name": "Waffle",
-          "cal": "370 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "370 Cal"
         },
         {
           "name": "Maple Syrup",
@@ -109,18 +72,11 @@
       "items": [
         {
           "name": "Cheese Pizza",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Garden Vegetable Pizza",
-          "cal": "160 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Coolfood Meal"
-          ]
+          "cal": "160 Cal"
         },
         {
           "name": "Meat Lovers' Pizza",
@@ -138,47 +94,27 @@
       "items": [
         {
           "name": "Chicken Salad Baguette",
-          "cal": "220 Cal",
-          "dietary": [
-            "Coolfood Meal",
-            "No Dairy"
-          ]
+          "cal": "220 Cal"
         },
         {
           "name": "BBQ Tofu Wrap",
-          "cal": "260 Cal",
-          "dietary": [
-            "Vegan",
-            "Coolfood Meal"
-          ]
+          "cal": "260 Cal"
         },
         {
           "name": "Baguette",
-          "cal": "330 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "330 Cal"
         },
         {
           "name": "White Bread",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Whole Wheat Bread",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Tortilla",
-          "cal": "310 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "310 Cal"
         },
         {
           "name": "Cheddar Cheese",
@@ -332,25 +268,15 @@
       "items": [
         {
           "name": "Tiramisu",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
+          "cal": "130 Cal"
         },
         {
           "name": "Blueberry Tart",
-          "cal": "100 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "100 Cal"
         },
         {
           "name": "Cream Cheese Brownie",
-          "cal": "260 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "260 Cal"
         },
         {
           "name": "Oreo Rice Krispie Square",
@@ -358,24 +284,15 @@
         },
         {
           "name": "Chocolate Chip Cookie",
-          "cal": "120 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "120 Cal"
         },
         {
           "name": "Oatmeal Raisin Cookie",
-          "cal": "120 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "120 Cal"
         },
         {
           "name": "Sugar Cookie",
-          "cal": "110 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "110 Cal"
         }
       ],
       "accent": "#3b82f6"
@@ -385,11 +302,7 @@
       "items": [
         {
           "name": "Soy Milk",
-          "cal": "10 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
+          "cal": "10 Cal"
         },
         {
           "name": "Coconut Yogurt",
