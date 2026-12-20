@@ -3,8 +3,8 @@
   "dateLabel": "Sun, Dec 20, 2026",
   "menuDate": "2026-12-20",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-19T23:11:18.261557-05:00",
-  "fetchedAtEpochMs": 1797739878261,
+  "fetchedAt": "2026-12-19T23:21:24.304076-05:00",
+  "fetchedAtEpochMs": 1797740484304,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -14,38 +14,19 @@
       "items": [
         {
           "name": "Hard Cooked Egg",
-          "cal": "80 Cal",
-          "dietary": [
-            "Vegetarian",
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "80 Cal"
         },
         {
           "name": "Scrambled Egg",
-          "cal": "140 Cal",
-          "dietary": [
-            "Vegetarian",
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "140 Cal"
         },
         {
           "name": "Mexicali Breakfast Sandwich",
-          "cal": "320 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Coolfood Meal"
-          ]
+          "cal": "320 Cal"
         },
         {
           "name": "Breakfast Sausage Patty",
-          "cal": "150 Cal",
-          "dietary": [
-            "No Dairy"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Potato Wedges (118 millilitre)",
@@ -58,11 +39,6 @@
         {
           "name": "Potato Wedges",
           "cal": "140 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ],
           "serving": "118 millilitre",
           "servingOptions": [
             "118 millilitre",
@@ -77,21 +53,11 @@
       "items": [
         {
           "name": "Za'atar Chickpeas",
-          "cal": "170 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "170 Cal"
         },
         {
           "name": "Wild Rice",
-          "cal": "120 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "120 Cal"
         },
         {
           "name": "Vegan Sausage",
@@ -100,12 +66,6 @@
         {
           "name": "Spinach Potato Plant Based Frittata",
           "cal": "160 Cal",
-          "dietary": [
-            "Vegan",
-            "Coolfood Meal",
-            "No Gluten",
-            "Eat Well"
-          ],
           "serving": "110 gram",
           "servingOptions": [
             "110 gram",
@@ -130,12 +90,7 @@
       "items": [
         {
           "name": "Sauteed Mushrooms",
-          "cal": "50 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "50 Cal"
         },
         {
           "name": "Egg",
@@ -217,31 +172,19 @@
       "items": [
         {
           "name": "Banana Muffin",
-          "cal": "70 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "70 Cal"
         },
         {
           "name": "Carrot Muffin",
-          "cal": "60 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "60 Cal"
         },
         {
           "name": "Chocolate Chunk Muffin",
-          "cal": "70 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "70 Cal"
         },
         {
           "name": "Cinnamon Swirl Danish",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Croissant",
