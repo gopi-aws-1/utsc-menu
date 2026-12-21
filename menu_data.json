@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "dateLabel": "Mon, Dec 21, 2026",
   "menuDate": "2026-12-21",
-  "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-21T16:21:08.786823-05:00",
-  "fetchedAtEpochMs": 1797888068786,
+  "mealPeriod": "Dinner",
+  "fetchedAt": "2026-12-21T16:31:13.797845-05:00",
+  "fetchedAtEpochMs": 1797888673797,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -13,37 +13,30 @@
       "name": "Home",
       "items": [
         {
-          "name": "Penne Primavera Rose",
-          "cal": "230 Cal",
+          "name": "Vegetable Fried Rice",
+          "cal": "190 Cal",
           "dietary": [
+            "Vegetarian",
+            "Coolfood Meal",
+            "No Dairy",
+            "Eat Well"
+          ]
+        },
+        {
+          "name": "Kale Chickpea Pomodoro Rigatoni",
+          "cal": "260 Cal",
+          "dietary": [
+            "Vegan",
             "Coolfood Meal"
           ]
         },
         {
-          "name": "Herb White Rice",
-          "cal": "130 Cal",
+          "name": "Vegetable Medley",
+          "cal": "60 Cal",
           "dietary": [
             "Vegan",
-            "No Gluten"
-          ]
-        },
-        {
-          "name": "Pulled Pork Sandwich",
-          "cal": "220 Cal",
-          "serving": "80 gram",
-          "servingOptions": [
-            "80 gram",
-            "110 gram"
-          ],
-          "servingCalories": [
-            {
-              "serving": "80 gram",
-              "cal": "220 Cal"
-            },
-            {
-              "serving": "110 gram",
-              "cal": "300 Cal"
-            }
+            "No Gluten",
+            "Eat Well"
           ]
         }
       ],
@@ -53,26 +46,33 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "Teriyaki Plant Based Meatballs",
-          "cal": "210 Cal",
+          "name": "Za'atar Tempeh Wrap",
+          "cal": "250 Cal",
           "dietary": [
             "Vegan",
-            "Plant Forward"
+            "Coolfood Meal"
           ]
         },
         {
-          "name": "Chana Masala Bowl",
-          "cal": "200 Cal",
+          "name": "Vegetable Medley",
+          "cal": "60 Cal",
           "dietary": [
             "Vegan",
-            "Coolfood Meal",
-            "Plant Forward",
+            "No Gluten",
+            "Eat Well"
+          ]
+        },
+        {
+          "name": "Vegetable Biryani",
+          "cal": "80 Cal",
+          "dietary": [
+            "Vegetarian",
             "No Gluten"
           ]
         },
         {
-          "name": "Asian Vegetable Medley",
-          "cal": "45 Cal",
+          "name": "Quinoa & Chickpea Pilaf",
+          "cal": "160 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
@@ -96,12 +96,23 @@
       "accent": "#ef4444"
     },
     {
-      "name": "Sushi/Dumpling Bar",
+      "name": "Pho/Ramen",
       "items": [
         {
-          "name": "Maki Roll",
+          "name": "Chicken Broth",
           "cal": "15 Cal",
-          "ingredients": "Roll, Maki, Crab, Avocado, Cucumber"
+          "dietary": [
+            "No Dairy",
+            "No Gluten"
+          ]
+        },
+        {
+          "name": "Vegetable Broth",
+          "cal": "60 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten"
+          ]
         }
       ],
       "accent": "#10b981"
@@ -127,16 +138,20 @@
       "name": "Pasta/Stir-Fry",
       "items": [
         {
-          "name": "Marinara Sauce",
-          "cal": "40 Cal"
+          "name": "Chicken",
+          "cal": "50 Cal"
         },
         {
-          "name": "Pesto Sauce",
-          "cal": "420 Cal"
+          "name": "Mixed Pepper",
+          "cal": "5 Cal"
         },
         {
-          "name": "Alfredo Sauce",
-          "cal": "100 Cal"
+          "name": "Red Onion",
+          "cal": "10 Cal"
+        },
+        {
+          "name": "Teriyaki Sauce",
+          "cal": "45 Cal"
         }
       ],
       "accent": "#ec4899"
@@ -363,6 +378,13 @@
           ]
         },
         {
+          "name": "Butter Tart Bar",
+          "cal": "220 Cal",
+          "dietary": [
+            "Vegetarian"
+          ]
+        },
+        {
           "name": "Chocolate Chip Rice Krispie Square",
           "cal": "100 Cal"
         },
@@ -378,14 +400,6 @@
           "cal": "130 Cal",
           "dietary": [
             "Vegetarian"
-          ]
-        },
-        {
-          "name": "WOW Butter Chocolate Fudge",
-          "cal": "300 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
           ]
         },
         {
