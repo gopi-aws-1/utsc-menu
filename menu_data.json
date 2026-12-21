@@ -3,8 +3,8 @@
   "dateLabel": "Mon, Dec 21, 2026",
   "menuDate": "2026-12-21",
   "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-21T14:10:58.597827-05:00",
-  "fetchedAtEpochMs": 1797880258597,
+  "fetchedAt": "2026-12-21T14:21:37.659513-05:00",
+  "fetchedAtEpochMs": 1797880897659,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -14,18 +14,11 @@
       "items": [
         {
           "name": "Penne Primavera Rose",
-          "cal": "230 Cal",
-          "dietary": [
-            "Coolfood Meal"
-          ]
+          "cal": "230 Cal"
         },
         {
           "name": "Herb White Rice",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
+          "cal": "130 Cal"
         },
         {
           "name": "Pulled Pork Sandwich",
@@ -54,30 +47,15 @@
       "items": [
         {
           "name": "Teriyaki Plant Based Meatballs",
-          "cal": "210 Cal",
-          "dietary": [
-            "Vegan",
-            "Plant Forward"
-          ]
+          "cal": "210 Cal"
         },
         {
           "name": "Chana Masala Bowl",
-          "cal": "200 Cal",
-          "dietary": [
-            "Vegan",
-            "Coolfood Meal",
-            "Plant Forward",
-            "No Gluten"
-          ]
+          "cal": "200 Cal"
         },
         {
           "name": "Asian Vegetable Medley",
-          "cal": "45 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "cal": "45 Cal"
         }
       ],
       "accent": "#f59e0b"
@@ -87,10 +65,7 @@
       "items": [
         {
           "name": "Waffle",
-          "cal": "370 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "370 Cal"
         }
       ],
       "accent": "#ef4444"
@@ -111,10 +86,7 @@
       "items": [
         {
           "name": "Cheese Pizza",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Pepperoni Pizza",
@@ -150,40 +122,23 @@
         },
         {
           "name": "Harissa Chickpea Sweet Potato Wrap",
-          "cal": "310 Cal",
-          "dietary": [
-            "Vegan",
-            "Coolfood Meal",
-            "Eat Well"
-          ]
+          "cal": "310 Cal"
         },
         {
           "name": "Baguette",
-          "cal": "330 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "330 Cal"
         },
         {
           "name": "White Bread",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Whole Wheat Bread",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "150 Cal"
         },
         {
           "name": "Tortilla",
-          "cal": "310 Cal",
-          "dietary": [
-            "Vegan"
-          ]
+          "cal": "310 Cal"
         },
         {
           "name": "Cheddar Cheese",
@@ -357,10 +312,7 @@
         },
         {
           "name": "Sticky Toffee Pudding",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "130 Cal"
         },
         {
           "name": "Chocolate Chip Rice Krispie Square",
@@ -368,32 +320,19 @@
         },
         {
           "name": "S'mores Brownie",
-          "cal": "200 Cal",
-          "dietary": [
-            "No Dairy"
-          ]
+          "cal": "200 Cal"
         },
         {
           "name": "Triple Chocolate Brownie",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "130 Cal"
         },
         {
           "name": "WOW Butter Chocolate Fudge",
-          "cal": "300 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
+          "cal": "300 Cal"
         },
         {
           "name": "Chocolate Chip Cookie",
-          "cal": "120 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "120 Cal"
         },
         {
           "name": "Double Chocolate Chip Cookie",
@@ -401,17 +340,11 @@
         },
         {
           "name": "Oatmeal Raisin Cookie",
-          "cal": "120 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "120 Cal"
         },
         {
           "name": "Sugar Cookie",
-          "cal": "110 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "cal": "110 Cal"
         }
       ],
       "accent": "#ef4444"
@@ -421,11 +354,7 @@
       "items": [
         {
           "name": "Soy Milk",
-          "cal": "10 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
+          "cal": "10 Cal"
         },
         {
           "name": "Coconut Yogurt",
