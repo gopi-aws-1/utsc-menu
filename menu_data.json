@@ -3,8 +3,8 @@
   "dateLabel": "Mon, Dec 21, 2026",
   "menuDate": "2026-12-21",
   "mealPeriod": "Dinner",
-  "fetchedAt": "2026-12-21T16:41:21.488894-05:00",
-  "fetchedAtEpochMs": 1797889281488,
+  "fetchedAt": "2026-12-21T16:51:06.591727-05:00",
+  "fetchedAtEpochMs": 1797889866591,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -46,37 +46,29 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "Za'atar Tempeh Wrap",
-          "cal": "250 Cal",
+          "name": "Teriyaki Plant Based Meatballs",
+          "cal": "210 Cal",
           "dietary": [
             "Vegan",
-            "Coolfood Meal"
+            "Plant Forward"
           ]
         },
         {
-          "name": "Vegetable Medley",
-          "cal": "60 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Vegetable Biryani",
-          "cal": "80 Cal",
+          "name": "Chickpea Curry",
+          "cal": "150 Cal",
           "dietary": [
             "Vegetarian",
-            "No Gluten"
+            "Coolfood Meal",
+            "No Gluten",
+            "Eat Well"
           ]
         },
         {
-          "name": "Quinoa & Chickpea Pilaf",
-          "cal": "160 Cal",
+          "name": "Herb White Rice",
+          "cal": "130 Cal",
           "dietary": [
             "Vegan",
-            "No Gluten",
-            "Eat Well"
+            "No Gluten"
           ]
         }
       ],
