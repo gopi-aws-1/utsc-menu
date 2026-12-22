@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "dateLabel": "Tue, Dec 22, 2026",
   "menuDate": "2026-12-22",
-  "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-22T16:21:08.980033-05:00",
-  "fetchedAtEpochMs": 1797974468980,
+  "mealPeriod": "Dinner",
+  "fetchedAt": "2026-12-22T16:31:45.567568-05:00",
+  "fetchedAtEpochMs": 1797975105567,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -13,34 +13,12 @@
       "name": "Home",
       "items": [
         {
-          "name": "Roasted Basa",
-          "cal": "70 Cal",
-          "dietary": [
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "name": "Veal Cutlet",
+          "cal": "120 Cal"
         },
         {
-          "name": "Vegetable Fried Rice",
-          "cal": "180 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Coolfood Meal",
-            "No Dairy",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Penne Alfredo",
-          "cal": "220 Cal",
-          "dietary": [
-            "Coolfood Meal"
-          ]
-        },
-        {
-          "name": "Bok Choy",
-          "cal": "40 Cal",
+          "name": "Asian Vegetable Medley",
+          "cal": "45 Cal",
           "dietary": [
             "Vegan",
             "No Gluten",
@@ -48,8 +26,27 @@
           ]
         },
         {
-          "name": "Teriyaki Sauce",
-          "cal": "80 Cal"
+          "name": "Penne Primavera Marinara",
+          "cal": "220 Cal",
+          "dietary": [
+            "Coolfood Meal",
+            "Eat Well"
+          ],
+          "serving": "215 gram",
+          "servingOptions": [
+            "215 gram",
+            "178 gram"
+          ],
+          "servingCalories": [
+            {
+              "serving": "178 gram",
+              "cal": "180 Cal"
+            },
+            {
+              "serving": "215 gram",
+              "cal": "220 Cal"
+            }
+          ]
         }
       ],
       "accent": "#3b82f6"
@@ -58,31 +55,20 @@
       "name": "Vegan",
       "items": [
         {
-          "name": "Chickpea Curry",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegetarian",
-            "Coolfood Meal",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Bok Choy",
-          "cal": "40 Cal",
+          "name": "Asian Noodle Stir Fry",
+          "cal": "45 Cal",
           "dietary": [
             "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Falafel",
-          "cal": "100 Cal",
-          "dietary": [
-            "Vegan",
-            "Plant Forward",
             "No Gluten"
+          ]
+        },
+        {
+          "name": "Asian Vegetable Medley",
+          "cal": "45 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten",
+            "Eat Well"
           ]
         }
       ],
@@ -104,6 +90,28 @@
         }
       ],
       "accent": "#ef4444"
+    },
+    {
+      "name": "Pho/Ramen",
+      "items": [
+        {
+          "name": "Chicken Broth",
+          "cal": "15 Cal",
+          "dietary": [
+            "No Dairy",
+            "No Gluten"
+          ]
+        },
+        {
+          "name": "Vegetable Broth",
+          "cal": "60 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten"
+          ]
+        }
+      ],
+      "accent": "#10b981"
     },
     {
       "name": "Pizza",
@@ -131,25 +139,29 @@
           ]
         }
       ],
-      "accent": "#10b981"
+      "accent": "#8b5cf6"
     },
     {
       "name": "Pasta/Stir-Fry",
       "items": [
         {
-          "name": "Marinara Sauce",
-          "cal": "40 Cal"
+          "name": "Chicken",
+          "cal": "50 Cal"
         },
         {
-          "name": "Pesto Sauce",
-          "cal": "420 Cal"
+          "name": "Mixed Pepper",
+          "cal": "5 Cal"
         },
         {
-          "name": "Alfredo Sauce",
-          "cal": "100 Cal"
+          "name": "Red Onion",
+          "cal": "10 Cal"
+        },
+        {
+          "name": "Teriyaki Sauce",
+          "cal": "45 Cal"
         }
       ],
-      "accent": "#8b5cf6"
+      "accent": "#ec4899"
     },
     {
       "name": "Salad Bar",
@@ -251,21 +263,14 @@
           "cal": ""
         }
       ],
-      "accent": "#ec4899"
+      "accent": "#06b6d4"
     },
     {
       "name": "Bakery",
       "items": [
         {
-          "name": "Confetti Rice Krispie Square",
-          "cal": "90 Cal"
-        },
-        {
-          "name": "Raspberry Coconut Bar",
-          "cal": "240 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
+          "name": "Vanilla Cupcake",
+          "cal": "310 Cal"
         },
         {
           "name": "Salted Caramel Brownie",
@@ -307,7 +312,7 @@
           ]
         }
       ],
-      "accent": "#06b6d4"
+      "accent": "#3b82f6"
     },
     {
       "name": "Smoothie",
@@ -341,7 +346,7 @@
           "cal": "0 Cal"
         }
       ],
-      "accent": "#3b82f6"
+      "accent": "#f59e0b"
     }
   ]
 }
