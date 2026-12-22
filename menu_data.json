@@ -3,8 +3,8 @@
   "dateLabel": "Tue, Dec 22, 2026",
   "menuDate": "2026-12-22",
   "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-22T08:11:02.496587-05:00",
-  "fetchedAtEpochMs": 1797945062496,
+  "fetchedAt": "2026-12-22T08:21:11.354957-05:00",
+  "fetchedAtEpochMs": 1797945671354,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -35,6 +35,10 @@
         {
           "name": "Chorizo Breakfast Wrap",
           "cal": "330 Cal"
+        },
+        {
+          "name": "Bacon",
+          "cal": "35 Cal"
         },
         {
           "name": "Home Style Potatoes (118 millilitre)",
