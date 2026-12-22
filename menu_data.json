@@ -3,8 +3,8 @@
   "dateLabel": "Tue, Dec 22, 2026",
   "menuDate": "2026-12-22",
   "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-22T11:40:59.814335-05:00",
-  "fetchedAtEpochMs": 1797957659814,
+  "fetchedAt": "2026-12-22T11:51:06.794134-05:00",
+  "fetchedAtEpochMs": 1797958266794,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -40,7 +40,12 @@
         },
         {
           "name": "Bok Choy",
-          "cal": ""
+          "cal": "40 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten",
+            "Eat Well"
+          ]
         },
         {
           "name": "Teriyaki Sauce",
@@ -64,11 +69,21 @@
         },
         {
           "name": "Bok Choy",
-          "cal": ""
+          "cal": "40 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten",
+            "Eat Well"
+          ]
         },
         {
           "name": "Falafel",
-          "cal": ""
+          "cal": "100 Cal",
+          "dietary": [
+            "Vegan",
+            "Plant Forward",
+            "No Gluten"
+          ]
         }
       ],
       "accent": "#f59e0b"
