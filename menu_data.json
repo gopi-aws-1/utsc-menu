@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "dateLabel": "Wed, Dec 23, 2026",
   "menuDate": "2026-12-23",
-  "mealPeriod": "Breakfast",
-  "fetchedAt": "2026-12-23T10:51:12.649705-05:00",
-  "fetchedAtEpochMs": 1798041072649,
+  "mealPeriod": "Lunch",
+  "fetchedAt": "2026-12-23T11:01:04.362482-05:00",
+  "fetchedAtEpochMs": 1798041664362,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
@@ -13,195 +13,183 @@
       "name": "Home",
       "items": [
         {
-          "name": "Hard Cooked Egg",
-          "cal": "80 Cal",
+          "name": "Macaroni & Cheese",
+          "cal": "280 Cal",
           "dietary": [
-            "Vegetarian",
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
+            "Vegetarian"
           ]
         },
         {
-          "name": "Mushroom & Spinach Frittata",
-          "cal": "110 Cal",
-          "dietary": [
-            "Vegetarian",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Scrambled Egg",
-          "cal": "140 Cal",
-          "dietary": [
-            "Vegetarian",
-            "No Dairy",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Breakfast Sausage",
-          "cal": "120 Cal",
+          "name": "Beef Slider",
+          "cal": "180 Cal",
           "dietary": [
             "No Dairy"
           ]
         },
         {
-          "name": "Home Fried Potatoes",
-          "cal": "140 Cal",
+          "name": "Asian Vegetable Medley",
+          "cal": "45 Cal",
           "dietary": [
             "Vegan",
-            "No Gluten"
+            "No Gluten",
+            "Eat Well"
+          ]
+        },
+        {
+          "name": "Potato Wedges",
+          "cal": "110 Cal",
+          "dietary": [
+            "Vegan",
+            "No Gluten",
+            "Eat Well"
           ]
         }
       ],
       "accent": "#3b82f6"
     },
     {
-      "name": "Vegan",
+      "name": "All Day Breakfast",
       "items": [
         {
-          "name": "Mushroom Caramelized Onion Polenta",
-          "cal": "150 Cal",
+          "name": "Waffle",
+          "cal": "370 Cal",
           "dietary": [
-            "Vegan",
-            "Coolfood Meal",
-            "No Gluten",
-            "Eat Well"
+            "Vegetarian"
           ]
         },
         {
-          "name": "Baked Beans",
-          "cal": "150 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
-        },
-        {
-          "name": "Lentil Dahl",
-          "cal": "160 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten"
-          ]
-        },
-        {
-          "name": "Jasmine Rice",
-          "cal": "130 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
+          "name": "Maple Syrup",
+          "cal": "50 Cal"
         }
       ],
       "accent": "#f59e0b"
     },
     {
-      "name": "Salad Bar",
+      "name": "Pizza",
       "items": [
         {
-          "name": "Plain Greek Yogurt",
-          "cal": ""
-        },
-        {
-          "name": "Strawberry Yogurt",
-          "cal": "490 Cal"
-        },
-        {
-          "name": "Vanilla Yogurt",
-          "cal": "100 Cal"
-        },
-        {
-          "name": "Cottage Cheese",
-          "cal": "25 Cal"
-        },
-        {
-          "name": "Granola",
-          "cal": ""
-        },
-        {
-          "name": "Baby Spinach",
-          "cal": "5 Cal"
-        },
-        {
-          "name": "Fruit Salad",
-          "cal": ""
-        },
-        {
-          "name": "Grapefruit",
-          "cal": ""
-        },
-        {
-          "name": "Mandarin Oranges",
-          "cal": ""
-        },
-        {
-          "name": "Mixed Berries",
-          "cal": ""
-        }
-      ],
-      "accent": "#ef4444"
-    },
-    {
-      "name": "Soup",
-      "items": [
-        {
-          "name": "Creamy Polenta",
-          "cal": "70 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Miso Soup",
-          "cal": ""
-        }
-      ],
-      "accent": "#10b981"
-    },
-    {
-      "name": "Bakery",
-      "items": [
-        {
-          "name": "Banana Muffin",
-          "cal": "70 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
-        },
-        {
-          "name": "Carrot Muffin",
-          "cal": "60 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
-        },
-        {
-          "name": "Chocolate Chunk Muffin",
-          "cal": "70 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
-        },
-        {
-          "name": "Cinnamon Swirl Danish",
+          "name": "Cheese Pizza",
           "cal": "150 Cal",
           "dietary": [
             "Vegetarian"
           ]
         },
         {
-          "name": "Croissant",
-          "cal": "110 Cal"
+          "name": "Classic Mushroom Pizza",
+          "cal": "160 Cal",
+          "dietary": [
+            "Vegetarian",
+            "Coolfood Meal"
+          ]
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "cal": "190 Cal"
+        },
+        {
+          "name": "Turkey Club Pizza",
+          "cal": "220 Cal"
         }
       ],
-      "accent": "#8b5cf6"
+      "accent": "#ef4444"
+    },
+    {
+      "name": "Salad Bar",
+      "items": [
+        {
+          "name": "Black Beans",
+          "cal": ""
+        },
+        {
+          "name": "Chickpeas",
+          "cal": ""
+        },
+        {
+          "name": "Feta Cheese",
+          "cal": ""
+        },
+        {
+          "name": "Hard Cooked Eggs",
+          "cal": ""
+        },
+        {
+          "name": "Kidney Beans",
+          "cal": ""
+        },
+        {
+          "name": "Pumpkin Seeds",
+          "cal": ""
+        },
+        {
+          "name": "Sunflower Seeds",
+          "cal": ""
+        },
+        {
+          "name": "Tofu",
+          "cal": ""
+        },
+        {
+          "name": "Croutons",
+          "cal": ""
+        },
+        {
+          "name": "Baby Kale",
+          "cal": "20 Cal"
+        },
+        {
+          "name": "Beets",
+          "cal": ""
+        },
+        {
+          "name": "Corn",
+          "cal": ""
+        },
+        {
+          "name": "Hoisin Chow Mein Salad",
+          "cal": ""
+        },
+        {
+          "name": "Iceberg Lettuce",
+          "cal": "10 Cal"
+        },
+        {
+          "name": "Kale Apple Chickpea Salad",
+          "cal": ""
+        },
+        {
+          "name": "Romaine Lettuce",
+          "cal": "10 Cal"
+        },
+        {
+          "name": "Spring Mix",
+          "cal": "0 Cal"
+        },
+        {
+          "name": "Tomato",
+          "cal": ""
+        },
+        {
+          "name": "Radish",
+          "cal": "0 Cal"
+        },
+        {
+          "name": "Balsamic Dressing",
+          "cal": "170 Cal"
+        },
+        {
+          "name": "Calorie Wise Ranch Dressing",
+          "cal": ""
+        },
+        {
+          "name": "Greek Feta Dressing",
+          "cal": "190 Cal"
+        },
+        {
+          "name": "Zesty Italian Dressing",
+          "cal": ""
+        }
+      ],
+      "accent": "#10b981"
     }
   ]
 }
