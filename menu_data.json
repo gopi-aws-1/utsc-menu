@@ -2,51 +2,13 @@
   "schemaVersion": 2,
   "dateLabel": "Wed, Dec 23, 2026",
   "menuDate": "2026-12-23",
-  "mealPeriod": "Lunch",
-  "fetchedAt": "2026-12-23T16:21:07.451456-05:00",
-  "fetchedAtEpochMs": 1798060867451,
+  "mealPeriod": "Dinner",
+  "fetchedAt": "2026-12-23T16:30:58.520616-05:00",
+  "fetchedAtEpochMs": 1798061458520,
   "verifiedSource": true,
   "locationName": "Harmony Commons Dining Hall",
   "sourceUrl": "https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall",
   "stations": [
-    {
-      "name": "Home",
-      "items": [
-        {
-          "name": "Macaroni & Cheese",
-          "cal": "280 Cal",
-          "dietary": [
-            "Vegetarian"
-          ]
-        },
-        {
-          "name": "Beef Slider",
-          "cal": "180 Cal",
-          "dietary": [
-            "No Dairy"
-          ]
-        },
-        {
-          "name": "Asian Vegetable Medley",
-          "cal": "45 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
-        },
-        {
-          "name": "Potato Wedges",
-          "cal": "110 Cal",
-          "dietary": [
-            "Vegan",
-            "No Gluten",
-            "Eat Well"
-          ]
-        }
-      ],
-      "accent": "#3b82f6"
-    },
     {
       "name": "All Day Breakfast",
       "items": [
@@ -62,7 +24,7 @@
           "cal": "50 Cal"
         }
       ],
-      "accent": "#f59e0b"
+      "accent": "#3b82f6"
     },
     {
       "name": "Pizza",
@@ -91,7 +53,7 @@
           "cal": "220 Cal"
         }
       ],
-      "accent": "#ef4444"
+      "accent": "#f59e0b"
     },
     {
       "name": "Salad Bar",
@@ -189,7 +151,7 @@
           "cal": ""
         }
       ],
-      "accent": "#10b981"
+      "accent": "#ef4444"
     }
   ]
 }
