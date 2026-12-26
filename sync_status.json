@@ -1,6 +1,6 @@
 {
-  "lastAttempt": "2026-12-26T00:31:57.770454-05:00",
+  "lastAttempt": "2026-12-26T00:41:35.578020-05:00",
   "lastSuccessfulFetch": "2026-12-23T19:58:27.016720-05:00",
-  "lastError": "Frame https://torontosc.mydininghub.ca/en/location/harmony-commons-dining-hall: Source meal selection cannot be verified",
+  "lastError": "Menu 'Closed' selector found, but no reliable food items (0)",
   "success": false
 }
