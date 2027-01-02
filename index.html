@@ -386,7 +386,7 @@
     <div class="header-left">
       <div class="campus-badge">UTSC • 3300 Ellesmere Rd</div>
       <div class="title">Harmony Commons Dining Hall</div>
-      <div class="subtitle" id="hours-subtitle">Breakfast: 8:00–11:00 AM &nbsp;|&nbsp; Lunch: 11:00 AM–4:30 PM &nbsp;|&nbsp; Dinner: 4:30–8:00 PM</div>
+      <div class="subtitle" id="hours-subtitle">Breakfast: 9:00–11:30 AM &nbsp;|&nbsp; Lunch: 11:30 AM–4:00 PM &nbsp;|&nbsp; Dinner: 4:00–9:00 PM</div>
     </div>
     <div class="header-right">
       <div class="diwali-greeting" aria-hidden="true">Happy Diwali</div>
@@ -438,9 +438,9 @@
 
     // These match published Harmony Commons hours. Adjust together with server ENV if hours change.
     var MEAL_TIMES = [
-      { name: "Breakfast", from: 800, to: 1100 },
-      { name: "Lunch", from: 1100, to: 1630 },
-      { name: "Dinner", from: 1630, to: 2000 }
+      { name: "Breakfast", from: 900, to: 1130 },
+      { name: "Lunch", from: 1130, to: 1600 },
+      { name: "Dinner", from: 1600, to: 2100 }
     ];
 
     function escapeHtml(value) {
@@ -630,9 +630,14 @@
 
     function menuNotAvailable(reason, closed) {
       MENU_DATA = { stations: [] };
-      window.menuEmptyTitle = "Published menu temporarily unavailable";
-      window.menuEmptySub = "Open the MyDiningHub source or ask an admin to run a source sync.";
-      setStatus("Menu unavailable", "offline");
+      var outsideService = expectedMeal(getTorontoNow()) === "Closed";
+      window.menuEmptyTitle = outsideService
+        ? "Harmony Commons is currently closed"
+        : "Published menu temporarily unavailable";
+      window.menuEmptySub = outsideService
+        ? "The next automatic menu refresh will run when breakfast service begins."
+        : "Open the MyDiningHub source or ask an admin to run a source sync.";
+      setStatus(outsideService ? "Dining hall closed — awaiting next service" : "Menu unavailable", "offline");
       document.getElementById("footer-timestamp").innerHTML = escapeHtml(reason);
       renderStations();
     }
