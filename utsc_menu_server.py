@@ -121,7 +121,7 @@ def mark_attempt(success: bool, error: str = "", fetched_at: str | None = None) 
     last = read_json(STATUS_PATH) or {}
     write_json_atomic(STATUS_PATH, {
         "lastAttempt": now,
-        "lastSuccessfulFetch": fetched_at if success else last.get("lastSuccessfulFetch"),
+        "lastSuccessfulFetch": (fetched_at or last.get("lastSuccessfulFetch")) if success else last.get("lastSuccessfulFetch"),
         "lastError": "" if success else error[:400],
         "success": success,
     })
