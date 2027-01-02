@@ -40,9 +40,9 @@ REFRESH_SECONDS = max(60, int(os.getenv("REFRESH_SECONDS", "120")))
 # Displayed meal windows for Harmony Commons (confirm when operational hours change).
 # Staff can override times through environment variables when dining hours change.
 MEAL_WINDOWS = (
-    ("Breakfast", os.getenv("BREAKFAST_START", "08:00"), os.getenv("BREAKFAST_END", "11:00")),
-    ("Lunch", os.getenv("LUNCH_START", "11:00"), os.getenv("LUNCH_END", "16:30")),
-    ("Dinner", os.getenv("DINNER_START", "16:30"), os.getenv("DINNER_END", "20:00")),
+    ("Breakfast", os.getenv("BREAKFAST_START", "09:00"), os.getenv("BREAKFAST_END", "11:30")),
+    ("Lunch", os.getenv("LUNCH_START", "11:30"), os.getenv("LUNCH_END", "16:00")),
+    ("Dinner", os.getenv("DINNER_START", "16:00"), os.getenv("DINNER_END", "21:00")),
 )
 COLORS = ("#3b82f6", "#f59e0b", "#ef4444", "#10b981", "#8b5cf6", "#ec4899", "#06b6d4")
 log = logging.getLogger("utsc-menu")
@@ -401,6 +401,12 @@ def pull_from_playwright(debug: bool = False, inspect_period: str | None = None,
 
     started = now_toronto()
     period = inspect_period or meal_period(started)
+    # MyDiningHub does not expose the meal selector outside service hours.
+    # Treat this as an expected no-service window, not a scraper failure.
+    # The next scheduled run during Breakfast/Lunch/Dinner will fetch the live menu.
+    if period == "Closed" and not inspect_period:
+        log.info("Harmony Commons is outside its published service windows; skipping source scrape")
+        return {"closed": True, "checkedAt": started.isoformat()}
     target_date = started + timedelta(days=inspect_day_offset)
     with sync_playwright() as p:
         options = {"headless": True}
@@ -512,6 +518,7 @@ def sync_once(debug: bool = False) -> bool:
         try:
             payload = pull_from_playwright(debug)
             if payload.get("closed"):
+                mark_attempt(True)
                 return True
             write_json_atomic(JSON_PATH, payload)
             mark_attempt(True, fetched_at=payload["fetchedAt"])
